@@ -10,7 +10,7 @@
 <meta name="apple-mobile-web-app-title" content="Piyano">
 <link rel="apple-touch-icon" href="./icon-180.png">
 <script>if(/^https?:$/.test(location.protocol))document.head.insertAdjacentHTML('beforeend','<link rel="manifest" href="./manifest.json"><link rel="icon" href="./icon-192.png">')</script>
-<meta name="description" content="CASIO CT-X700 ile piyanoya başla. 96 adım adım ders, 228 şarkı, nota okuma, günlük parmak egzersizleri ve Türkçe kullanım kılavuzu.">
+<meta name="description" content="CASIO CT-X700 ile piyanoya başla. 96 ders, 292 şarkı, okul şarkıları, nota tahmini, nota okuma, günlük parmak egzersizleri ve Türkçe kullanım kılavuzu.">
 <meta name="referrer" content="no-referrer">
 <title>CASIO CT-X700 · Piyano Atölyesi</title>
 <style>
@@ -1034,6 +1034,150 @@ body[data-view=home] .flight{margin-top:8px}
 #pairCode::placeholder{color:#656681;opacity:1}
 #inside .weekBars b{font-size:12px}
 #examFeedback button:focus-visible,.flight button:focus-visible,.goalButtons button:focus-visible{outline:3px solid #6743e5;outline-offset:2px}
+.schoolDoors{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:18px 0}
+.schoolDoors button{display:flex;text-align:left;gap:15px;align-items:center;padding:9px 21px 9px 15px;border:1px solid #f2d6ad;background:linear-gradient(108deg,#fff6e5,#ffe8c3);border-radius:20px;color:#422942;min-width:0}
+.schoolDoors button+button{background:linear-gradient(106deg,#eeebff,#e5d9ff);border-color:#dbd1f8;color:#322062}
+.schoolDoors button>svg:first-child{width:74px;height:66px;flex:none;transform:rotate(-6deg);transition:transform .2s}
+.schoolDoors button:hover>svg:first-child{transform:rotate(3deg) scale(1.06)}
+.schoolDoors button>svg:last-child{margin-left:auto;width:22px;height:22px}
+.schoolDoors b,.schoolDoors small{display:block;line-height:1.4}
+.schoolDoors b{font-size:19px;font-weight:800;letter-spacing:-.04em}
+.schoolDoors small{font-size:14px;margin-top:2px;color:#55475e}
+.schoolCover>svg{height:90%;width:90%}
+.library .schoolTab{background:#ffefcf;border-color:#f0d69c;color:#674422;white-space:nowrap}
+.library .schoolTab[aria-pressed=true]{background:#623ecb;color:white}
+body[data-view=guess] .hero{min-height:0;max-width:750px;padding:20px 0;display:flex;align-items:center;justify-content:space-between;flex-wrap:nowrap}
+body[data-view=guess] .hero h1{font-size:clamp(23px,4vw,32px);letter-spacing:-.05em}
+.earDesk{max-width:750px;margin:auto;border:1px solid #dedcec;border-radius:28px;background:white;overflow:hidden;box-shadow:0 12px 44px #39335f0b}
+.earDesk button,.schoolDoors button{touch-action:manipulation}
+.earDesk button:focus-visible,.schoolDoors button:focus-visible{outline:3px solid #5024c4;outline-offset:2px}
+.earIntro,#earListen{position:relative;background:radial-gradient(ellipse at 50% 82%,#fff5d8 0%,transparent 52%),linear-gradient(124deg,#e1d6ff 0,#ffe6df 76%,#ffdcab);display:flex;align-items:center;justify-content:center;gap:26px;color:#281950}
+.earIntro{padding:26px 34px}
+.listenArt{width:142px;height:120px;flex:none}
+.earDesk h2{font-size:clamp(23px,3vw,32px);line-height:1.15;letter-spacing:-.045em;margin:0}
+.earIntro p{max-width:410px;font-size:16px;color:#4f4067;line-height:1.5;margin:9px 0 0}
+.earInner{padding:clamp(18px,3vw,32px)}
+.earLine,.earPrompt{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.earLine b{font-size:17px}
+.earLine span,.earHint{font-size:14px;color:#625c7b;font-weight:500}
+.earHint{margin:18px 0 0;text-align:center;line-height:1.5}
+.earModes,.earChoices,.earSamples,.earActions{display:flex;gap:12px;align-items:stretch}
+.earModes{margin:13px 0 25px}
+.earModes button,.earChoices button,.earSample{flex:1;min-width:0;background:#faf9ff;min-height:64px;font-size:18px;font-weight:800;color:#2c2353;border:1px solid #dcd7ee;border-radius:15px;box-shadow:0 4px 0 #e5e0f2;padding:9px 5px}
+.earModes button small{display:block;font-size:13px;font-weight:500;margin-top:3px}
+.earModes button[aria-pressed=true]{background:#f0eaff;box-shadow:0 3px 0 #6949dc;border:2px solid #6949dc;color:#5532c3}
+.earSamples{margin:14px 0 6px;gap:6px}
+.earSample{min-height:67px;background:linear-gradient(white,#f5f4fc);border-radius:8px 8px 13px 13px;font-size:17px;display:grid;place-items:end center;padding-bottom:10px}
+.earSample:active,.earChoices button:not(:disabled):active{transform:translateY(3px);background:#ece4ff;box-shadow:0 1px 0 #8c77d4}
+.earGo,.earActions .btn{min-height:52px;justify-content:center}
+.earGo{width:100%;margin:21px auto 0}
+.earRail{display:flex;gap:6px;margin:14px 0 19px}
+.earRail i{background:#ebe9f5;flex:1;height:7px;border-radius:6px}
+.earRail .earHit{background:#17a17b}.earRail .earMiss{background:#ea8059}.earRail .earCurrent{background:#7043e6}
+#earListen{width:100%;padding:10px 12px 51px;border:0;border-radius:20px;gap:16px}
+#earListen .listenArt{width:118px;height:100px}
+#earListen span:last-child{position:absolute;bottom:12px;display:flex;align-items:center;gap:7px;font-size:15px;font-weight:800;color:#482a82;background:#fff;padding:8px 18px;border-radius:30px}
+#earListen span:last-child svg{height:18px;width:18px}
+.earWave{display:flex;align-items:center;justify-content:center;gap:5px;height:112px}
+.earWave i{width:5px;background:#734bcf;border-radius:9px;opacity:.65}
+.earWave:nth-child(3){transform:scaleX(-1)}
+.sounding .earWave i{animation:listenWave .42s ease-in-out infinite alternate}
+.sounding .listenArt{animation:earNod .54s ease-in-out alternate infinite}
+@keyframes listenWave{from{transform:scaleY(.52)}to{transform:scaleY(1.34);opacity:1}}
+@keyframes earNod{from{transform:rotate(-4deg)}to{transform:rotate(5deg)}}
+.earPrompt{margin:12px 0}
+.earPrompt h2{font-size:23px}
+.earPrompt button{min-height:44px;white-space:nowrap}
+.earChoices button{display:flex;justify-content:center;align-items:center;gap:10px;min-height:76px;font-size:25px}
+.earChoices button small{font-size:12px;color:#674da8;background:#ece6fa;border-radius:6px;padding:4px 7px}
+.earChoices button:disabled{opacity:1;cursor:default}
+.earChoices button.right{background:#dcf9ed;border-color:#229774;box-shadow:0 3px #229774;color:#065b48}
+.earChoices button.wrong{background:#fff1ed;border-color:#de794b;box-shadow:0 3px #de794b;color:#8c351e}
+.earChoices em{font-style:normal}
+.earResult,#earSoundHelp:not(:empty){text-align:center;padding:13px 10px;border-radius:14px;margin-top:17px;font-size:16px}
+.earResult.correct{color:#11604f;background:#e7f9f2}
+.earResult.revise,#earSoundHelp:not(:empty){color:#793a26;background:#fff1df}
+.earActions{margin-top:16px;flex-wrap:wrap}
+.earActions button{flex:1 1 auto;scroll-margin-bottom:88px}
+#earReply:focus,#earTotal:focus{outline:none}
+.earInner>h3{text-align:center;margin:12px 0 0}
+@media(max-width:840px){
+.schoolDoors{gap:10px}.schoolDoors button{padding:10px;gap:7px}.schoolDoors button>svg:first-child{width:55px;height:54px}
+.schoolDoors b{font-size:17px}.schoolDoors small{font-size:13px}
+}
+@media(max-width:680px){
+.library .bankTools .schoolTab{grid-column:1/-1;grid-row:3}
+.schoolDoors{gap:9px;margin:14px 0}
+.schoolDoors button{display:block;position:relative;border-radius:16px;padding:8px 8px 12px;text-align:center}
+.schoolDoors button>svg:first-child{width:58px;height:50px;margin:auto}
+.schoolDoors button>svg:last-child{position:absolute;top:12px;right:10px;height:17px;width:17px}
+.schoolDoors b{font-size:16px}.schoolDoors small{font-size:12px;line-height:1.25}
+body[data-view=guess] .hero{padding:10px 0;gap:4px}
+body[data-view=guess] .hero .link{font-size:13px;gap:4px;min-height:44px}
+.earDesk{border-radius:20px}
+.earIntro{padding:15px;gap:12px}.earIntro .listenArt{width:26%;height:auto}
+.earIntro p{font-size:14px;margin-top:6px}
+.earInner{padding:15px}
+.earLine b{font-size:15px}.earLine span{font-size:12px}
+.earModes,.earChoices,.earActions{gap:8px}
+.earModes button{font-size:16px}.earSample{font-size:15px;min-height:56px;padding:6px 1px}
+.earSamples{gap:4px}
+.earChoices.size4{display:grid;grid-template-columns:1fr 1fr;row-gap:12px}
+.earChoices button{min-height:56px;font-size:21px;gap:6px}
+.earChoices.size3 small{display:none}
+.earPrompt{margin:6px 0}.earPrompt h2{font-size:18px}
+.earPrompt .link{font-size:13px;gap:3px}
+.earWave{height:80px;gap:3px}.earWave i{width:3px}
+#earListen{gap:10px;padding:6px 5px 46px}
+#earListen .listenArt{width:90px;height:77px}
+#earListen span:last-child{font-size:14px;bottom:9px;padding:7px 12px}
+.earRail{gap:4px;margin:11px 0 13px}.earRail i{height:6px}
+.earActions button.btn{font-size:14px;min-height:46px;gap:5px;padding:7px}
+.earActions button[data-a=earNext]{flex-basis:100%}
+.earResult{padding:10px 6px;font-size:14px}
+.earHint{font-size:13px}
+}
+@media(max-width:370px){
+.earIntro .listenArt{width:62px}.earIntro h2{font-size:20px}
+.earInner{padding:11px}
+.earPrompt h2{font-size:16px}.earPrompt .link svg,.earActions .btn:not(.primary) svg{display:none}
+.earLine span{font-size:11px}.earLine b{font-size:14px}
+.schoolDoors b{font-size:14px}.schoolDoors small{font-size:11px}
+}
+@media(prefers-reduced-motion:reduce){.sounding .earWave i,.sounding .listenArt{animation:none}.schoolDoors button>svg:first-child{transition:none}}
+body[data-view=guess] .hero>.actions{width:auto;flex:0 0 auto;margin:0}
+body[data-view=guess] .hero>div:first-child{flex:1;min-width:0}
+.earModes button{display:block;line-height:1.3;height:auto}
+.earModes button small{display:block}
+.earSample{height:auto;min-height:64px}
+.earSample:focus-visible{outline-offset:-2px}
+.earDesk button:disabled{color:#5c5671}
+.earDesk .earChoices button:disabled:not(.right):not(.wrong){opacity:.75}
+.earChoices .right,.earChoices .wrong{opacity:1}
+.earDesk .earChoices button:disabled{cursor:default}
+.earDesk .earChoices button.right{color:#065b48}
+.earDesk .earChoices button.wrong{color:#8c351e}
+.earDesk .earSample.activeTone{background:#e7dfff;box-shadow:0 2px 0 #7656d8;transform:translateY(2px)}
+.earChoices small{line-height:1.1}
+.earDesk #earSoundHelp:not(:empty){line-height:1.35;font-size:14px}
+.earDesk #earSoundHelp .link{display:inline-flex;min-height:44px}
+.earDesk [data-a=earNext]{scroll-margin-bottom:12px}
+@media(max-width:680px){.earSample{min-height:56px}.earModes button{min-height:62px}}
+@media(max-width:355px){body[data-view=guess] .hero h1{font-size:21px}.earLine{gap:4px}}
+@media(max-width:400px){.earSamples:has(>button:nth-child(7)){display:grid;grid-template-columns:repeat(4,1fr);row-gap:9px}}
+@media(max-height:530px) and (orientation:landscape){
+body[data-view=guess] .hero{padding:4px 0}
+.earInner{padding:12px}
+.earRail{margin:6px 0}
+.earChoices.size4{display:flex}
+.earChoices button{min-height:47px}
+#earListen{padding:0;gap:8px}
+#earListen .listenArt{height:59px;width:67px}
+.earWave{height:60px}
+#earListen span:last-child{position:static}
+.earPrompt{margin:0}
+}
+
 
 .movePanel{display:grid;min-width:0;gap:10px;background:var(--wash);border:1px solid var(--line);padding:16px;border-radius:18px}
 .movePanel .btn{justify-self:start;min-height:44px;max-width:100%;white-space:normal}
@@ -1121,7 +1265,7 @@ function ribbon(){
     return svg+'<g fill="#a28bef" font-family="Music"><text transform="translate(620 116) rotate(-16)" opacity=".45" font-size="35">\ue1d5</text><text transform="translate(733 72) rotate(-10)" opacity=".63" font-size="45">\ue1d7</text><text transform="translate(870 57) rotate(13)" opacity=".75" font-size="52">\ue1d5</text><text transform="translate(968 111) rotate(12)" opacity=".43" font-size="37">\ue1d7</text></g></svg>'
 }
 function page(view,top,stage='',bottom='',show=false){
-    stopMic();micFeedback('');practiceTick(true);exam=null;
+    leaveEar();stopMic();micFeedback('');practiceTick(true);exam=null;
     closePop();stopTransport();clearTimeout(dayTimer);dayState=null;silence();stopMetro();if(recording)endRecord();exercise=null;practiceMode='';screen=view;trackState=null;introStep=-1;document.body.dataset.view=view;
     document.documentElement.classList.remove('focus');$('expand').innerHTML=icon('expand');
     $('top').innerHTML=top;$('stage').innerHTML=stage;$('bottom').innerHTML=bottom;$('studio').hidden=!show;
@@ -1132,7 +1276,7 @@ function modules(){                                                   // Seçile
     return '<div class="grid">'+coursePlan[tier].chapters.map(([name,ids],i)=>'<button class="module" data-a="pack:'+i+'"><span class="eyebrow">'+coursePlan[tier].name+' · '+pad(i+1)+'</span><h3>'+name+'</h3><span class="meta">'+completed(ids)+' / '+ids.length+' ders</span><span class="next">'+icon('arrow')+'</span><img src="'+photos[i]+'" alt=""></button>').join('')+'</div>'
 }
 function home(){
-    page('home',titleBar('Piyano stüdyosu',pref.intro<3&&!pref.courseStarted&&!pref.done.length?'Orta Do’yu bul, üç tuşla ilk melodini çal.':'Bugün hangi şarkıyı çalmak istersin?',btn('songs','Şarkılar','note')+btn('begin',pref.intro>=3||pref.courseStarted||pref.done.length?'Derse devam':pref.intro?'Devam et':'İlk dersim','play','btn primary'),true),'',progressStrip()+dailyBanner()+'<section class="block"><div class="row"><h2>Eğitim modülleri</h2><button class="link" data-a="learn">Tüm dersler ('+lessons.length+') '+icon('arrow')+'</button></div>'+modules()+'</section><div class="block cards">'+'<button class="item" data-a="demo"></button>'+tile('midi','midi',midiPort?'MIDI bağlı':'MIDI bağla','Bilgisayarda kendi klavyenle çalış')+tile('panel','studio','CT-X700 düğme rehberi','43 düğme, gösterge ve bağlantı')+tile('bank','note','Şarkı bankası',book.length+' parça · Türkçe ve yabancı şarkılar')+'</div>',true);playUI();setRange(span===12?1:0)
+    page('home',titleBar('Piyano stüdyosu',pref.intro<3&&!pref.courseStarted&&!pref.done.length?'Orta Do’yu bul, üç tuşla ilk melodini çal.':'Bugün hangi şarkıyı çalmak istersin?',btn('songs','Şarkılar','note')+btn('begin',pref.intro>=3||pref.courseStarted||pref.done.length?'Derse devam':pref.intro?'Devam et':'İlk dersim','play','btn primary'),true),'',newActivities()+progressStrip()+dailyBanner()+'<section class="block"><div class="row"><h2>Eğitim modülleri</h2><button class="link" data-a="learn">Tüm dersler ('+lessons.length+') '+icon('arrow')+'</button></div>'+modules()+'</section><div class="block cards">'+'<button class="item" data-a="demo"></button>'+tile('midi','midi',midiPort?'MIDI bağlı':'MIDI bağla','Bilgisayarda kendi klavyenle çalış')+tile('panel','studio','CT-X700 düğme rehberi','43 düğme, gösterge ve bağlantı')+tile('bank','note','Şarkı bankası',book.length+' parça · Türkçe ve yabancı şarkılar')+'</div>',true);playUI();setRange(span===12?1:0)
 }
 function tile(a,i,t,s){return btn(a,'<span class="badge">'+icon(i)+'</span><span><b>'+t+'</b><small>'+s+'</small></span>'+icon('next'),'','item')}
 function data(id){var raw=atob($(id).textContent),u=new Uint8Array(raw.length);for(var k=0;k<raw.length;k++)u[k]=raw.charCodeAt(k);return u}
@@ -1142,13 +1286,13 @@ var black=n=>[1,3,6,8,10].includes(n%12);
 var audio,master,buffers={},audioData,voices=new Map(),held=new Set(),pedal=false,tempoTimer,beat=0,tapTimes=[],tone=0,layer=false,split=false,powered=true,midiPort,midi,recording=false,recStart,record=[],isPlaying=false,loop=false,jobs=[],exercise=null,shift=0,first=48,span=36,keyMap={},touchMap={},heldKeys={},lastNote=60,demoIndex=0;
 var sounds=[['001','StagePno','Sahne piyanosu'],['024','E.Piano1','Elektrikli piyano'],['044','Vibes 1','Vibrafon'],['079','Organ','Org'],['187','Strings','Yaylılar'],['255','Flute','Flüt']];
 var useMedia=false,activeMedia=new Set(),sampleUrls={};
-function mediaVoice(m,v,rate=1){                                          // Web Audio yoksa gömülü kaydı çalar. Örnek kullanım mediaVoice(60,.7)
+function mediaVoice(m,v,rate=1,ready,failed){                                          // Web Audio yoksa gömülü kaydı çalar. Örnek kullanım mediaVoice(60,.7)
     var root=clamp(Math.round(m/3)*3,36,84);
     if(!sampleUrls[root])sampleUrls[root]='data:audio/mpeg;base64,'+audioData[root];
     var a=new Audio(sampleUrls[root]);a.preservesPitch=false;a.webkitPreservesPitch=false;
     a.playbackRate=rate*2**((m-root)/12);a.strength=v;a.volume=clamp(pref.volume/100*v,0,1);
     activeMedia.add(a);a.onended=()=>activeMedia.delete(a);
-    a.play().catch(e=>{if(activeMedia.delete(a)&&e.name==='NotAllowedError')toast('Sesi açmak için bir kez tuşa dokun.')});
+    a.play().then(()=>{if(ready)ready()}).catch(e=>{if(failed){failed();return}if(activeMedia.delete(a)&&e.name==='NotAllowedError')toast('Sesi açmak için bir kez tuşa dokun.')});
     return ()=>{activeMedia.delete(a);a.pause();a.removeAttribute('src');a.load()}
 }
 function audioReady(){
@@ -1723,7 +1867,7 @@ function chordUI(){
 function chordHints(){all('.key.hint').forEach(k=>k.classList.remove('hint'));chord.forEach(n=>{if($('k'+n))$('k'+n).classList.add('hint')})}
 function practice(){
     page('practice',titleBar('Alıştırmalar','Bir beceri seç veya bir melodiyle çalış.',btn('songs','Şarkıları aç','note','btn primary')),
-    dailyBanner()+'<div class="cards">'+tile('quiz:read','book','Nota okuma','Sol ve fa anahtarı · 10 soru')+tile('quiz:ear','ear','Kulak eğitimi','Sesi dinle ve tuşunu bul · 10 soru')+tile('chord','studio','Akor kitabı','300 akor · Çevrimler ve arpejler')+tile('rhythm','metro','Ritim tut','Metronomla zamanlama ölçümü')+tile('lesson:200','note','Gam atölyesi','48 gam · Sağ ve sol el çalışması')+tile('signBook','cap','Nota sözlüğü','Anahtarlar, süreler, suslar ve işaretler')+'</div><section class="block stack"><h2>Melodi çalışmaları</h2><p class="soft">Şarkı bankasından seçilen eserler için sadeleştirilmiş eğitim düzenlemeleri.</p><div class="cards">'+songs.map((s,i)=>tile('lesson:'+(100+i),'note',s.name,s.notes.length+' nota · Dinle, izle, hatırla')).join('')+'</div></section>')
+    newActivities()+dailyBanner()+'<div class="cards">'+tile('quiz:read','book','Nota okuma','Sol ve fa anahtarı · 10 soru')+tile('quiz:ear','ear','Kulak eğitimi','Sesi dinle ve tuşunu bul · 10 soru')+tile('chord','studio','Akor kitabı','300 akor · Çevrimler ve arpejler')+tile('rhythm','metro','Ritim tut','Metronomla zamanlama ölçümü')+tile('lesson:200','note','Gam atölyesi','48 gam · Sağ ve sol el çalışması')+tile('signBook','cap','Nota sözlüğü','Anahtarlar, süreler, suslar ve işaretler')+'</div><section class="block stack"><h2>Melodi çalışmaları</h2><p class="soft">Şarkı bankasından seçilen eserler için sadeleştirilmiş eğitim düzenlemeleri.</p><div class="cards">'+songs.map((s,i)=>tile('lesson:'+(100+i),'note',s.name,s.notes.length+' nota · Dinle, izle, hatırla')).join('')+'</div></section>')
 }
 function quiz(mode){
     page('practice',titleBar(mode==='read'?'Nota okuma':'Kulak eğitimi',mode==='read'?'Portedeki notayı klavyede bul.':'Duyduğun sesi Do4 ile Si4 arasındaki beyaz tuşlarda bul.',btn('practice','Geri','back')),
@@ -1987,8 +2131,8 @@ function pageResults(q,stars=false){
 function globalResults(){
     var q=norm($('globalQ').value),html='';
     if(q){
-        html=[['daily','El ve parmak egzersizleri','Günlük sağ el, sol el ve iki el çalışması'],['lesson:200','Gam atölyesi','Majör, doğal minör, armonik minör, melodik minör'],['signBook','Nota sözlüğü','Porte, sus, nüans, süre ve tekrar işaretleri'],['chord','Akor kitabı','Akorlar, çevrimler ve arpejler'],['rhythm','Ritim tut','Vuruş ve tempo']].map(([action,name,desc])=>norm(name+' '+desc).includes(q)?result(action,'Çalış',name,desc):'').join('');
-        html+=book.filter(s=>songMatch(s,q)).map(s=>result('openTrack:'+s.id,levels[s.level],s.title,s.artist)).join('');
+        html=[['guess','Nota tahmini','Oyun · Dinle ve şıklardan seç'],['school','Okul şarkıları','İlkokul · Şarkı ve tekerlemeler'],['daily','El ve parmak egzersizleri','Günlük sağ el, sol el ve iki el çalışması'],['lesson:200','Gam atölyesi','Majör, doğal minör, armonik minör, melodik minör'],['signBook','Nota sözlüğü','Porte, sus, nüans, süre ve tekrar işaretleri'],['chord','Akor kitabı','Akorlar, çevrimler ve arpejler'],['rhythm','Ritim tut','Vuruş ve tempo']].map(([action,name,desc])=>norm(name+' '+desc).includes(q)?result(action,'Çalış',name,desc):'').join('');
+        html+=book.filter(s=>songMatch(s,q)).map(s=>result('openTrack:'+s.id,levels[s.level],schoolTitle(s),s.artist)).join('');
         html+=courseOrder.map(l=>{var tag='Ders '+pad(l.order+1),level=coursePlan[l.tier];return norm(tag+' '+level.name+' '+level.chapters[l.chapter][0]+' '+l.name+' '+l.text+' '+l.device).includes(q)?result('lesson:'+l.id,tag,l.name,level.name+' · '+level.chapters[l.chapter][0]):''}).join('');
         html+=functionNames.map((name,i)=>norm(name+' '+menuCodes[i]).includes(q)?result('fn:'+(i+1),'Ayar '+pad(i+1),name,menuCodes[i]):'').join('');
         html+=controls.map((c,i)=>norm(c.join(' ')).includes(q)?result('ctrl:'+i,'Tuş '+(i+1),c[0]):'').join('');
@@ -2139,7 +2283,10 @@ function init(){
     $('transports').innerHTML=rock('rew','Önceki demo','rew','minor')+rock('play','Oynat / durdur','play')+rock('skip','Sonraki demo','skip','minor')+rock('record','Kaydet / durdur')+rock('loop','Tekrar','repeat','minor');
     $('timing').innerHTML=hard('slower','TEMPO','minus')+hard('faster','TEMPO','plus')+hard('toggleMetro','METRO','metro');
     $('features').innerHTML=hard('split','SPLIT','','minor')+hard('layer','LAYER','','minor')+hard('chord','CHORD')+hard('settings','FUNC.');
-    $('staffMini').innerHTML=staff([60],[],true);mini();volume(pref.volume);home();wire()
+    $('staffMini').innerHTML=staff([60],[],true);mini();volume(pref.volume);home();wire();
+    var activity=new URLSearchParams(location.search).get('ac');
+    if(activity==='nota-tahmini')earLobby();
+    if(activity==='okul-sarkilari')studentAction('school')
 }
 function wire(){
 document.addEventListener('click',e=>{var b=e.target.closest('[data-a]');if(!b||b.disabled)return;var [a,v]=b.dataset.a.split(':');act(a,v)});
@@ -2192,7 +2339,7 @@ function act(a,v){
     if(a==='menuItem'){closePop();act(v);return}
     if(a==='sampleChord'){stopTransport();playChord(v);return}
     var n=+v;
-    if(newAction(a,n)||studentAction(a,n))return;
+    if(earAction(a,n)||newAction(a,n)||studentAction(a,n))return;
     if(useMedia&&['split','layer'].includes(a)){toast('Bu tarayıcıda yalnız piyano sesi kullanılabiliyor.');return}
     if(['home','learn','practice','manual','progress','search','page','jump','settings','bank','panel','beatGuide','chord','lesson','pack','ctrl','piece','midi','about'].includes(a)&&isPlaying)stopTransport();
     if(!powered&&['tone','play','record','toggleMetro','layer','split','demo','listen','chordSound','arp','sound'].includes(a)){powered=true;powerUI()}
@@ -2421,8 +2568,9 @@ function expandBook(){                                                     // Es
         else tip+='Her ölçüde '+top+' vuruş say. Ayak ucunla vuruşları sessizce takip et.';
         book.push({id:book.length,title,artist:'Türkü'+(credit?' · '+credit:''),level,bpm:[56,60,64][level],part:mode+' · '+sign,tip,site:folkRoot+encodeURIComponent(key)+'.txt',credit:'SymbTr · '+firstBar+'–'+(firstBar+bars.length-1)+'. ölçüler',bars,meter,sign,tr:true,group:'folk',mode,shift})
     });
+    addSchoolSongs();
     book.forEach(s=>{
-        s.index=norm([s.title,s.artist,s.tr?'Türkçe':'',s.group==='pop'?'Pop':'',s.mode||''].join(' '));
+        s.index=norm([s.title,s.artist,s.tr?'Türkçe':'',s.group==='pop'?'Pop':'',s.mode||'',s.schoolName||'',s.aliases||'',s.schoolName||s.group==='school'?'Okul şarkıları ilkokul':''].join(' '));
         s.keys={};s.bars.forEach(r=>r.notes.forEach((m,i)=>{if(black(m))s.keys[m]=pitchName(r,i).slice(0,-1)}))
     })
 }
@@ -2431,28 +2579,31 @@ function songMatch(s,q){                                                  // Tü
 }
 function library(back=false){                                             // Şarkı bankasını ve cihaz dizinini açar. Örnek kullanım library()
     page('songs',titleBar('Şarkı bankası',book.length+' parça · Notaları izle, akorları dinle.',btn('deviceBank','<span>CT-X700 <span class="deviceLabel">cihaz </span>listesi</span>','studio')),
-    '<div class="library"><div class="filterLine">'+searchBox('songSearch','Şarkı veya sanatçı ara')+'<div class="filters" id="levels" role="group" aria-label="Zorluk"></div></div><div class="bankTools">'+btn('onlyTR','Türkçe','','tab')+btn('toggleFaves','Favorilerim','heart','tab')+'<select aria-label="Şarkı grubu" id="collection"><option value="all">Tüm türler</option><option value="pop">Pop</option><option value="folk">Türküler</option><option value="device">CT-X700</option></select>'+btn('alpha','A–Z','','tab')+'<b id="songCount" role="status"></b></div><div id="songGrid"></div><div id="songPages"></div><details class="panel block footnotes"><summary>Parçalar ve seviyeler nasıl seçildi?</summary><p>Kolay parçalarda önce sağ elinle çalış. Orta düzeyde elin daha çok yer değiştirir. Zor parçalarda hızlı geçişler ve ara vuruşlar var. Düzeyler burada çaldığın bölüme göre belirlendi. CT-X700 cihaz listesi, kılavuzun özgün 001–176 numaralarını gösterir. Türküler ve pop parçaları bu sayfada çalınır.</p><p>Pop seçkisi için 14.12.2026 tarihli <a target="_blank" rel="noopener noreferrer" href="https://kworb.net/spotify/country/tr_daily.html">Türkiye</a> ve <a target="_blank" rel="noopener noreferrer" href="https://kworb.net/spotify/country/global_daily.html">dünya</a> listelerinden, sevilen film müziklerinden ve pop eserlerinden yararlanıldı. Kaynaklar her parçanın altında. Notalar ve eşlikler ilk çalışmaya uygun olarak kısaltıldı. İnternet yalnız dış bağlantılarda gerekir.</p>'+folkCredit+'</details></div>');
+    '<div class="library"><div class="filterLine">'+searchBox('songSearch','Şarkı veya sanatçı ara')+'<div class="filters" id="levels" role="group" aria-label="Zorluk"></div></div><div class="bankTools">'+btn('onlyTR','Türkçe','','tab')+btn('toggleFaves','Favorilerim','heart','tab')+btn('schoolFilter','Okul şarkıları','cap','tab schoolTab')+'<select aria-label="Şarkı grubu" id="collection"><option value="all">Tüm türler</option><option value="school">Okul şarkıları</option><option value="pop">Pop</option><option value="folk">Türküler</option><option value="device">CT-X700</option></select>'+btn('alpha','A–Z','','tab')+'<b id="songCount" role="status"></b></div><div id="songGrid"></div><div id="songPages"></div><details class="panel block footnotes"><summary>Parçalar ve seviyeler nasıl seçildi?</summary><p>Kolay parçalarda önce sağ elinle çalış. Orta düzeyde elin daha çok yer değiştirir. Zor parçalarda hızlı geçişler ve ara vuruşlar var. Düzeyler burada çaldığın bölüme göre belirlendi. CT-X700 cihaz listesi, kılavuzun özgün 001–176 numaralarını gösterir. Okul şarkılarında sağ elde kısa ve sadeleştirilmiş melodiler, sol elde önerilen eşlikler var. Bazı ezgiler birden çok adla bilinir. “Daha Dün Annemizin” ile “Küçük Yıldız” aynı melodiyi paylaşır.</p><p>Pop seçkisi için 14.12.2026 tarihli <a target="_blank" rel="noopener noreferrer" href="https://kworb.net/spotify/country/tr_daily.html">Türkiye</a> ve <a target="_blank" rel="noopener noreferrer" href="https://kworb.net/spotify/country/global_daily.html">dünya</a> listelerinden, sevilen film müziklerinden ve pop eserlerinden yararlanıldı. Kaynaklar her parçanın altında. Notalar ve eşlikler ilk çalışmaya uygun olarak kısaltıldı. İnternet yalnız dış bağlantılarda gerekir.</p>'+folkCredit+'</details></div>');
     $('songSearch').value=songQuery;$('songSearch').oninput=e=>{songQuery=e.target.value;showTracks(0)};
     $('collection').value=songSet;$('collection').onchange=e=>{songSet=e.target.value;showTracks(0)};showTracks(songPage);
     if(back)window.scrollTo(0,songOffset)
 }
 function songCover(s){                                                     // Türü çizimle ayırt eder. Örnek kullanım songCover(book[28])
+    if(s.group==='school'||s.schoolName&&songSet==='school')return schoolCover(s);
     if(s.group==='folk')return '<span class="cover folkArt" aria-hidden="true"><svg viewBox="0 0 96 96" fill="none"><g transform="rotate(39 48 48)"><path d="M53 58Q78 86 54 99Q21 105 30 74L41 55Z" fill="#4a2240" opacity=".19" transform="translate(1 3)"/><path d="M44 53L45 -5L51 -5L53 57" fill="#462642" stroke="#301936" stroke-width="1.2"/><path d="M44 1H52M44 5H52M44 9H52M44 14H52M44 19H52M44 25H52M44 32H52M44 40H52M44 49H52" stroke="#fedba7" opacity=".85"/><path d="M43 48C38 59 25 69 26 86C27 110 70 109 70 85C70 69 57 58 53 48Z" fill="#ac5536" stroke="#5f2931" stroke-width="2"/><path d="M43 48C40 58 29 69 29 84C29 106 67 106 67 84C67 69 56 58 53 48Z" fill="#ffcb84" stroke="#f5a05d" stroke-width="2"/><circle cx="48" cy="68" r="6" fill="#512d40" stroke="#b76d46" stroke-width="2"/><path d="M38 85H58" stroke="#633447" stroke-width="4"/><path d="M46 0L45 88M48 0V88M50 0L51 88" stroke="#fffae3" stroke-width=".84"/></g><path d="M20 14V31M12 22H28" stroke="#fff" stroke-width="2.8" stroke-linecap="round" transform="rotate(14 20 22)"/><circle cx="32" cy="12" r="2.5" fill="white"/></svg></span>';
     if(s.group==='device')return '<span class="cover pianoArt" aria-hidden="true">'+icon('studio')+'</span>';
     return '<span class="cover" aria-hidden="true"><i></i><em>'+icon('note')+'</em></span>'
 }
 function trackCard(s){                                                    // Bir eseri kapak ve seviye ile gösterir. Örnek kullanım trackCard(book[0])
-    var tag=s.tr?'<small class="languageTag">Türkçe</small>':'';
-    return '<article class="trackCard palette'+(s.id%6)+'">'+btn('openTrack:'+s.id,songCover(s)+'<span><small class="level lv'+s.level+'">'+levels[s.level]+'</small>'+tag+'<b>'+escapeHTML(s.title)+(pref.played.includes(s.id)?' '+icon('check'):'')+'</b><small>'+escapeHTML(s.artist)+'</small></span>','','openTrack')+starButton(s.id)+'</article>'
+    var tag=s.tr||s.schoolName?'<small class="languageTag">Türkçe</small>':'';
+    return '<article class="trackCard palette'+(s.id%6)+'">'+btn('openTrack:'+s.id,songCover(s)+'<span><small class="level lv'+s.level+'">'+levels[s.level]+'</small>'+tag+'<b>'+escapeHTML(schoolTitle(s))+(pref.played.includes(s.id)?' '+icon('check'):'')+'</b><small>'+escapeHTML(s.artist)+'</small></span>','','openTrack')+starButton(s.id)+'</article>'
 }
 function showTracks(pageIndex=0){                                         // Dil, tür, zorluk, arama ve favorileri kesiştirir. Örnek kullanım showTracks(0)
-    var q=norm(songQuery),items=book.filter(s=>(levelFilter<0||s.level===levelFilter)&&(!favOnly||pref.faves.includes(s.id))&&(!turkishOnly||s.tr)&&(songSet==='all'||s.group===songSet)&&songMatch(s,q));
+    var q=norm(songQuery),items=book.filter(s=>(levelFilter<0||s.level===levelFilter)&&(!favOnly||pref.faves.includes(s.id))&&(!turkishOnly||s.tr||s.schoolName)&&(songSet==='all'||s.group===songSet||songSet==='school'&&s.schoolName)&&songMatch(s,q));
     if(sortedSongs)items.sort((a,b)=>a.title.localeCompare(b.title,'tr-TR'));
+    else if(songSet==='school')items.sort((a,b)=>(a.schoolName?229.5:a.id)-(b.schoolName?229.5:b.id));
     else items.sort((a,b)=>songRank(a)-songRank(b));
     var pages=Math.ceil(items.length/songSize);
     songPage=clamp(pageIndex,0,Math.max(0,pages-1));
     $('levels').innerHTML=['Tümü',...levels].map((l,i)=>'<button data-a="level:'+(i-1)+'" aria-pressed="'+(i-1===levelFilter)+'">'+l+'</button>').join('');
-    for(var [a,on] of [['toggleFaves',favOnly],['onlyTR',turkishOnly],['alpha',sortedSongs]])document.querySelector('[data-a="'+a+'"]').setAttribute('aria-pressed',String(on));
+    for(var [a,on] of [['toggleFaves',favOnly],['onlyTR',turkishOnly],['schoolFilter',songSet==='school'],['alpha',sortedSongs]])document.querySelector('[data-a="'+a+'"]').setAttribute('aria-pressed',String(on));
+    document.querySelector('.schoolTab').innerHTML=songSet==='school'?icon('back')+'Tüm türlere dön':icon('cap')+'Okul şarkıları';
     $('songCount').textContent=items.length+' parça';
     $('songGrid').innerHTML=items.slice(songPage*songSize,(songPage+1)*songSize).map(trackCard).join('')||'<section class="panel stack noSongs"><h3>Bu seçimde şarkı yok.</h3><p>'+(favOnly?'Sevdiğin şarkıları kalbe dokunarak ekleyebilirsin.':'Bir filtreyi kaldır veya daha kısa bir sözcük yaz.')+'</p>'+btn('resetTracks','Tüm şarkıları göster','note','btn primary')+'</section>';
     $('songPages').innerHTML=pages>1?circle('songPage:'+Math.max(0,songPage-1),'Önceki sayfa','prev')+'<label>Sayfa <select id="chooseSongs" aria-label="Şarkı sayfası">'+Array.from({length:pages},(_,i)=>'<option value="'+i+'" '+(i===songPage?'selected':'')+'>'+(i+1)+'</option>').join('')+'</select> / '+pages+'</label>'+circle('songPage:'+Math.min(pages-1,songPage+1),'Sonraki sayfa','next'):'';
@@ -2462,7 +2613,7 @@ function showTracks(pageIndex=0){                                         // Dil
     }
 }
 function songRank(s){                                                     // Yeni ve sevilen eserleri birlikte öne çıkarır. Örnek kullanım songRank(book[0])
-    var index=[2,0,20,28,1,19,29,22,4,30,5,21,3,31,23,32,24,16].indexOf(s.id);
+    var index=[2,0,228,20,28,229,1,19,29,22,4,30,5,21,3,31,23,32,24,16].indexOf(s.id);
     return index<0?100+s.id:index
 }
 function changeSongPage(n){                                              // Yeni sayfadaki ilk parçaya odaklanır. Örnek kullanım changeSongPage(1)
@@ -2853,11 +3004,11 @@ function openTrack(id){                                                  // Par�
     if(black(last))last++;
     var chords=[...new Set(s.bars.flatMap(r=>r.left))];
     var source=s.site?'<p>Nota kaynağı · <a href="'+s.site+'" rel="noopener noreferrer" target="_blank">'+s.credit+'</a>'+(s.analysis?' · <a href="'+s.analysis+'" rel="noopener noreferrer" target="_blank">Hooktheory akor analizi</a>':'')+'</p>':guideLink(54);
-    var body='<div class="songTop row">'+btn('songs','Şarkılar','back','link')+'<div class="pair"><button class="link" id="showScore" data-a="showScore">'+icon('book')+'Büyük nota</button><span class="level lv'+s.level+'">'+levels[s.level]+'</span>'+starButton(id)+'</div></div><section class="songDesk panel"><div class="trackHead row"><div><h2>'+escapeHTML(s.title)+'</h2><small>'+escapeHTML(s.artist)+' · '+escapeHTML(s.part)+'</small></div><div class="flex controls"><button class="btn primary" id="trackPlay" data-a="trackPlay">'+icon('play')+'Dinle</button>'+btn('slowerSong','Yavaş','','tab')+btn('cycleBar','Ölçüyü tekrarla','repeat','tab')+btn('backing','Akorlar','vol','tab')+'</div></div>'+
+    var body='<div class="songTop row">'+btn('songs','Şarkılar','back','link')+'<div class="pair"><button class="link" id="showScore" data-a="showScore">'+icon('book')+'Büyük nota</button><span class="level lv'+s.level+'">'+levels[s.level]+'</span>'+starButton(id)+'</div></div><section class="songDesk panel"><div class="trackHead row"><div><h2>'+escapeHTML(schoolTitle(s))+'</h2><small>'+escapeHTML(s.artist)+' · '+escapeHTML(s.part)+'</small></div><div class="flex controls"><button class="btn primary" id="trackPlay" data-a="trackPlay">'+icon('play')+'Dinle</button>'+btn('slowerSong','Yavaş','','tab')+btn('cycleBar','Ölçüyü tekrarla','repeat','tab')+btn('backing','Akorlar','vol','tab')+'</div></div>'+
     '<div class="deskGrid"><div><div class="barNav row">'+circle('barPrev','Önceki ölçü','prev')+'<span id="barTitle"></span>'+circle('barNext','Sonraki ölçü','next')+'</div><div id="sheet"></div><div id="barNotes"></div></div><aside><div class="row"><b>Sol el · Akor</b>'+btn('teachSong','Nasıl çalınır?','info','link')+'</div><div id="barChords"></div><p id="coach" role="status"></p><div class="track"><i id="trackMeter"></i></div></aside></div></section><section id="reader" hidden></section>';
     var foot='<section class="block panel stack tips"><h3>Çalma ipucu</h3><p>'+s.tip+'</p><p>Sağ elinle mor tuşları sırayla çal. Küçük rakamlar sesin hangi oktavda olduğunu, alttaki sayılar kaç vuruş sürdüğünü gösterir. Sus işaretinde bekle. Önce sadece melodiyi dene, sonra sol elini ekle.</p></section>'+
     '<section class="block"><div class="row"><h2>Nota ve akorlar</h2>'+btn('bar:0','Başa dön','turn','link')+'</div><div class="wholeSheet">'+s.bars.map((r,k)=>'<button class="lineBar" data-a="bar:'+k+'"><b>'+pad(k+1)+'</b><span class="leftText">'+r.left.map(c=>c.replace('b','♭')).join(' → ')+'</span><span class="wholeNotes">'+songNotes(r)+'</span></button>').join('')+'</div></section>'+
-    '<section class="block stack"><h3>Sol el için tuşlar</h3><p>Bu çizimler Fa₂’den orta Do’ya kadar uzanır. Yeşil tuşlara birlikte bas. İlk denemede yalnızca en soldaki yeşil tuşu çalabilirsin.</p><div class="chordSet">'+chords.map(c=>btn('sampleChord:'+c,'<b>'+c.replace('b','♭')+' · '+spellLeft(c)+'</b>'+leftDiagram(c),'','panel')).join('')+'</div></section><section class="block panel stack footnotes"><h3>Kaynak ve düzenleme</h3><p>Bu bölüm kısa, sadeleştirilmiş bir çalışma düzenlemesidir. Ton, ritim ve akorlar kayıttan farklı olabilir.</p>'+source+(s.group==='folk'?'<p>Kaynak makamı · '+escapeHTML(s.mode)+'. Piyano için ton değişimi · '+(s.shift>0?'+':'')+s.shift+' yarım ses. Ölçüdeki sayılar dörtlük nota cinsinden gösterilir.</p>'+folkCredit:'')+'</section>';
+    '<section class="block stack"><h3>Sol el için tuşlar</h3><p>Bu çizimler Fa₂’den orta Do’ya kadar uzanır. Yeşil tuşlara birlikte bas. İlk denemede yalnızca en soldaki yeşil tuşu çalabilirsin.</p><div class="chordSet">'+chords.map(c=>btn('sampleChord:'+c,'<b>'+c.replace('b','♭')+' · '+spellLeft(c)+'</b>'+leftDiagram(c),'','panel')).join('')+'</div></section><section class="block panel stack footnotes"><h3>Kaynak ve düzenleme</h3><p>Bu bölüm kısa, sadeleştirilmiş bir çalışma düzenlemesidir. Ton, ritim ve akorlar kayıttan farklı olabilir.</p>'+source+(s.group==='school'?'<p>Akorlar başlangıç düzeyi için önerilen eşliklerdir. İlk denemende tek elle çalışmak için Akorlar düğmesini kapatabilirsin.</p>':'')+(s.group==='folk'?'<p>Kaynak makamı · '+escapeHTML(s.mode)+'. Piyano için ton değişimi · '+(s.shift>0?'+':'')+s.shift+' yarım ses. Ölçüdeki sayılar dörtlük nota cinsinden gösterilir.</p>'+folkCredit:'')+'</section>';
     page('songs','',body,foot,true);
     document.body.dataset.view='track';trackState={song:s,range:[start,last],row:0,pos:0,start:0,listening:false,done:false};
     drawKeys();pickBar(0);songSettings()
@@ -2953,6 +3104,8 @@ function studentAction(a,n){                                             // Öğ
     case 'dailyPlay':playDrill();break;
     case 'morePanel':instrumentMenu();break;
     case 'songs':library(!!t);break;
+    case 'school':songSet='school';songPage=0;levelFilter=-1;songQuery='';favOnly=false;sortedSongs=false;turkishOnly=false;library();break;
+    case 'schoolFilter':songSet=songSet==='school'?'all':'school';$('collection').value=songSet;showTracks();break;
     case 'onlyTR':turkishOnly=!turkishOnly;showTracks(0);break;
     case 'alpha':sortedSongs=!sortedSongs;showTracks(0);break;
     case 'songPage':changeSongPage(n);break;
@@ -3175,7 +3328,7 @@ function tidyActivity(){ // Son 366 günü korur. Örnek kullanım tidyActivity(
 }
 function portable(){ // Yalnız eğitim alanlarını seçer. Örnek kullanım portable()
     tidyActivity();
-    var data={v:1};['done','played','intro','best','warmup','tests','awards','minutesLog','goal','goalAt','last','lastAt','courseStarted'].forEach(k=>data[k]=pref[k]);
+    var data={v:1};['done','played','intro','best','earRecords','warmup','tests','awards','minutesLog','goal','goalAt','last','lastAt','courseStarted'].forEach(k=>data[k]=pref[k]);
     return JSON.stringify(data)
 }
 function acceptProgress(r){ // Cihaz kayıtlarını tekilleştirir. Örnek kullanım acceptProgress(profile)
@@ -3186,6 +3339,7 @@ function acceptProgress(r){ // Cihaz kayıtlarını tekilleştirir. Örnek kulla
     });
     if(valid(r.intro,3))pref.intro=Math.max(r.intro,pref.intro);
     if(valid(r.best,10))pref.best=Math.max(r.best,pref.best);
+    if(Array.isArray(r.earRecords))pref.earRecords=earPools.map((_,i)=>Math.max(earBest(i),valid(r.earRecords[i],10)?r.earRecords[i]:0));
     if(valid(r.last,lessons.length-1)&&time(r.lastAt)&&r.courseStarted&&(r.lastAt>pref.lastAt||!pref.courseStarted)){
         pref.last=r.last;pref.lastAt=r.lastAt;pref.courseStarted=true;
         pref.courseTier=lessons[r.last].tier;pref.courseChapter=lessons[r.last].chapter;
@@ -3400,6 +3554,244 @@ function startDiary(){ // Var olan öğrenci kaydını genişletir. Örnek kulla
             offlineReady=!!cache;if(offlineReady&&$('cacheHint'))$('cacheHint').textContent='Çevrimdışı kullanım hazır.'
         }).catch(()=>{offlineReady=false})
     }
+}
+
+var schoolScores=[
+["Bak Postacı Geliyor",0,78,4,"Sağ elini Re’den La’ya yerleştir. Sol ile başla. Son Do için başparmağını sola kaydır. Son ölçünün son sesini Do’ya indir.","Selam veriyor","https://notanehri.com/bak-postaci-geliyor-melodika-nota/","Nota Nehri",["C g f g a g f e2","G>C d f e d e4","C g. f/ g a g f e2","G>C d f e d c4"]],
+["Benim Annem Güzel Annem",1,76,3,"İçinden bir, iki diye say. Üçüncü vuruşta Do ve Re’yi art arda çal. İnce Do’ya geçmeden önce elini sağa taşı.","Küçücükken başucumda Anneler Günü","https://www.kolaynota.com/benim-annem-do-re-mi-notasi/","Kolaynota",["C -4 c d","C e2 e2 e f","G e2 d2 d e","F f3 a g f","C e4 g e","Dm d2 d2 e f","F>C a2 g2 C a","C g3 e g f","C e4 -2"]],
+["Küçük Kurbağa",0,80,4,"Sol’den Mi’ye inerken Fa’yı atla. Aynı parmakla üç kısa Mi çal. Sonraki satırda aynı hareketi Fa ile Re arasında dene.","Kulağın nerede","https://notanehri.com/kucuk-kurbaga-melodika-nota/","Nota Nehri",["C g e e e g e e e","C>G g a g e f d3","G f d d d f d d d","G>C f g f d e c3"]],
+["Mini Mini Bir Kuş",0,74,4,"Sol tuşundan başla. İlk beş Sol’ü sakin çal. İnce Do’ya ulaştığında La’ya dönmek için Si’yi atla.","Mini mini bir kuş donmuştu konmuştu","https://notanehri.com/mini-mini-bir-kus-donmustu-melodika-notalari/","Nota Nehri",["G g g g g g2 d2","G g2 a2 b4","Am C3 C a2 a2","G b2 a2 g4","Am C2 C2 a2 a2","G b2 b2 g2 g2","G g2 g g g2 d2","G g g a2 b4","Am C3 C a2 a2","G b2 a2 g4"]],
+["Kırmızı Balık",0,72,2,"Başparmağın Do’da, işaret parmağın Re’de, orta parmağın Mi’de dursun. Üçüncü ölçüdeki ilk iki Do çok kısa.","Kırmızı balık gölde Balıkçı Hasan","https://notanehri.com/kirmizi-balik-golde-kivrila-kivrila-yuzuyor-notalari/","Nota Nehri",["C c c d c","C d e d2","C c/ c/ d c c","G d e e d","C c c d c","C d e e d","G c d c d","G e e d2","C c c d c","C d e d2","G c d c d","G e d3","C c c d c","C d e e d","G c d c d","G e e d2","C c c d c","C d e e d"]],
+["Ali Baba’nın Bir Çiftliği Var",1,82,4,"Do’dan Fa’ya atlamayı tek başına dene. Si bemol, Si’nin hemen solundaki siyah tuş. İnce Do’lardan sonra biraz bekle.","Ali Babanın çiftliği hayvanlar","https://notanehri.com/ali-babanin-ciftligi-melodika-nota/","Nota Nehri",["F c2 f2 f2 f2","F>C a2 g f e f g2","C g2 g2 g2 b-2","F a g f g a4","F C2 -2 C2 -2","Bb D C b- a b-4","C b- a g f g2 C2","F a2 g2 f4"]],
+["Arkadaşım Eşek",1,74,2,"İlk La’dan ince Mi’ye geçişi hazırla. Nakarattaki Si ve ince Do birbirine çok yakın iki beyaz tuş. Bu kısmı önce yavaş dinle.","Barış Manço","https://notanehri.com/arkadasim-esek-org-notalari/","Nota Nehri",["Am a a E E","Am F F E2","Dm D D F F","Am E4","Dm D D F F","Am E D C2","E b b C b","Am a4","Am A A G G","Am F F E2","Dm D D F F","Am E4","Dm D D F F","Am E D C C","E b b C b","Am a4","Am a b/ C/ a e","Am a b/ C/ a e","Am a b/ C/ a g","Am a4"]],
+["Öğretmenim Canım Benim",1,70,4,"İlk iki Do’yu eşit tut. İki vuruş beklediğin yerde ellerini gevşet. İkinci bölümde art arda gelen Re’leri say.","Öğretmenler Günü","https://notanehri.com/ogretmenim-canim-benim-cocuk-sarkisi-keman-org-flut-notalari/","Nota Nehri",["C c2 c2 d e2 e","F>G f2 e d2 d e2","C>G d c3 d e f2","C>G g2 e2 a g e f","G d4 -4","Dm d2 d2 e f3","C e2 e2 f g3","F>G a2 g2 d2 e2","F>C f2 e2 d c3","C e g3 e2 g2","F>C d e f2 e4","G d2 e f g2 f2","C e2 d2 c4"]],
+["Arı Vız Vız Vız",1,76,4,"Melodi burada Fa’dan başlıyor. Si bemol için üçlü siyah tuş grubunun en sağındaki tuşa dokun. Vızıldayan kısa sesleri eşit çal.","Yaz geldi çiçekler açtı","https://notanehri.com/ari-viz-viz-viz-cocuk-sarki-do-re-mi-melodika-nota/","Nota Nehri",["F f a a a g a b- b-","C e g g g f g a2","F f a a a g a b- b-","C>F e g g g f e f2","F a2 f g a b-2 g","C>F g e2 f g a3","F a2 f g a b-2 g","C>F g g f e f4"]],
+["Baltalar Elimizde",0,84,4,"İlk ölçüde ikişer Sol ve Mi çal. Aynı hareketi bir tuş sola kaydır. Son ölçüde Do’yu iki vuruş tut.","Uzun ip belimizde Ormana","https://www.kolaynota.com/baltalar-elimizde-uzun-ip-belimizde-nota/","Kolaynota",["C g g e e g g e2","G f f d d f f d2","C>F c d e f g a g f","G>C e2 d2 c4"]],
+["Kestane Gürgen Palamut",1,78,2,"Re’den Sol’e geç, dört Sol’ü say. Son satırdaki kısa susta ellerini kaldır. Son Re’yi duyunca dur.","Orman Ne Güzel","https://www.kolaynota.com/kestane-gurgen-palamut-do-re-mi-notalari/","Kolaynota",["Gm d g g g","Gm g f g a","Dm g a f g","Dm e f e d","Gm d g g g","Gm g f g a","Dm g a f g","Dm e f e d","Dm d c d e","Dm f g e f","C e f g f","Dm e/ -/ f e d","Dm d c d e","Dm f g e f","C e f g f","Dm e/ -/ f e d"]],
+["Gel Bize Katıl Bize",0,76,4,"İkişer kez çaldığın La, Sol ve Fa’yı bir merdiven gibi düşün. İkinci yarıda merdiven Sol’den başlıyor.","Hem oyuna hem söze","https://www.kolaynota.com/gel-bize-katil-bize-do-re-mi-notalari/","Kolaynota",["F a a g g f f g2","F a a g g f f g2","C g g f f e e f2","Dm f f e f d2 d2","C g g f f e e f2","Dm f f e f d2 d2"]],
+["Bir Dünya Bırakın",1,72,4,"Önce aşağı inen Sol, Fa, Mi, Re’yi çal. Orta bölümdeki Si ile Si bemolün farkını dinle. Başa dönen melodiyi tanıyabilecek misin?","Oynaya oynaya gelin çocuklar El ele","https://notanehri.com/oynaya-oynaya-gelin-cocuklar-sarkisi-notalari/","Nota Nehri",["G g2 f e d d d2","F f e2 d e f g a","G g2 f e d d d2","C f e2 d c2 c2","G>C g a b c C b C2","C>G g C C b b2 C2","Bb>F b-2 b- a b- C a f","C g2 a f e f g2","G g2 f e d d d2","F f e2 d e f g a","G g2 f e d d d2","C f e2 d c2 c2"]],
+["Bir Gün Bir Gün Bir Çocuk",0,80,4,"Serçe parmağın Sol’de, başparmağın Do’da olsun. İlk iki ölçünün sonundaki Mi’nin daha sonra Do’ya nasıl dönüştüğünü dinle.","Karga ile Tilki Bir gün bir hırsız karga","https://notanehri.com/karga-ile-tilki-melodika-ve-flut-notalari/","Nota Nehri",["C g g c c g g e2","G>C f f d d g2 e2","C g g c c g g e2","G>C f f d d c4","G>C f f d d g g e2","G>C f f d d g2 e2","C g g c c g g e2","G>C f f d d c4"]],
+["Havada Bir Top Bulut Olsam",0,72,4,"Yalnızca üç tuş gerekiyor. Önce iki kısa ses çal, sonra uzun Mi’yi tut. Son iki Do’yu ayrı ayrı duyur.","Bulut olsam","https://www.kolaynota.com/havada-bir-top-bulut-olsam-do-re-mi-notalari/","Kolaynota",["C c d e2 e2 e2","C c d e2 e4","C c d e2 e2 e2","C c d e2 e4","C e d c2 e d e2","G>C d e c2 c4","C e d c2 e d e2","G>C d e c2 c4"]],
+["Neşeli Ol Ki Genç Kalasın",0,88,4,"Sol ve Si arasındaki mesafeyi bul. Aynı kalıbı Si’den başlayarak bir kez daha çal. İnce Mi en yüksek sesin.","Neşeli ol ki","https://notanehri.com/neseli-ol-ki-genc-kalasin-melodika-keman-gitar-flut-org-notalari-cocuk-sarkisi/","Nota Nehri",["G g2 g a b2 b2","D>G a g a b g4","G b2 b C D2 D2","C>G C b C D b4","G>C D2 D2 E2 E2","Am>D C b C a D2 D2","G g2 g a b2 b2","D>G a g a b g4"]],
+["Müzik Dersi",1,78,4,"Do’dan ince Do’ya çıkarken Mi’den sonra başparmağını altından geçirip Fa’ya getir. İnerken bu hareketi tersine çevir.","Zil çalıyor çocuklar","https://www.kolaynota.com/muzik-dersi-do-re-mi-melodika-notalari/","Kolaynota",["C e e f f g g a2","G>C b b C a g g e2","Dm>G e e d d f f b2","G>C a a g g b b C2","C c2 d2 e2 f2","G>C g2 a2 b2 C2","C C2 b2 a2 g2","F>C f2 e2 d2 c2"]],
+["Ellerim Parmaklarım",0,76,4,"Elini Mi ile La arasına yerleştir. La ve Sol’ü önce birer vuruş, sonra ikişer vuruş tut.","Sağ elimde beş parmak Sol elimde","https://www.kolaynota.com/ellerim-parmaklarim-do-re-mi-notalari/","Kolaynota",["C g a g f e f g2","C g a g f e f g2","F a2 g2 a2 g2","F>C a4 g4","C g a g f e f g2","C g a g f e f g2","F a2 g2 a2 g2","F>C a4 g4"]],
+["Balık Ördek Kurbağa",0,74,2,"Başparmağını Re’ye yerleştir. İlk ölçüde Fa’ya iki kez geri dön. Her ölçüde iki vuruş say.","Zıp zıplar karada","https://notanehri.com/balik-ordek-kurbaga-melodika-ve-flut-notalari/","Nota Nehri",["Dm d f e f","Dm d e f2","C e f g g","Dm d d d2","G g g f f","C e f g2","C e f g g","Dm d d d2"]],
+["Araba Gelir Düt Düt Düt",0,82,4,"Do, Re ve Mi için üç parmağını hazır tut. Son bölümdeki inişi önce sesinle söyle, sonra çal.","Araba gelir","https://www.kolaynota.com/araba-gelir-dut-dut-dut-nota/","Kolaynota",["C e e c d e e e2","C e e c d e e e2","C e e c d e e e2","C e2 d2 c4"]],
+["Ah Ne Süslü Kelebek",0,76,2,"İlk dört ölçüde Do, Re ve Mi yeterli. Sonra aynı parmakları Fa, Sol ve La’ya kaydır.","Kelebek","https://notanehri.com/ah-ne-suslu-kelebek-notalari/","Nota Nehri",["C c d c d","G e e d2","C c d c d","G e e d2","F f g f g","C a a g2","F f g f g","C a a g2"]],
+["Masal Şarkısı",0,70,4,"Mi ve Fa’yı yan yana bul. İlk iki ölçüdeki uzun Sol’leri dikkatle dinle. Sonunda Mi’de dinlen.","Dağlar ardında bir orman varmış","https://notanehri.com/masal-sarkisi-daglar-ardinda-bir-orman-varmis-nota/","Nota Nehri",["C e e f f e g g2","F a a g2 e e f f","C g g a e e f f e","C e e f f e g g2","F a a g2 e e f f","C g g a e e f f e"]],
+["Dostluk",1,76,4,"İlk ölçüde Do, Mi ve Sol’e atlayarak çık. Uzun Mi’yi üç vuruş tutup yeni cümleden önce nefes al.","Dostluk şarkısı","https://notanehri.com/dostluk-sarkisi-notalari/","Nota Nehri",["C c e g2 e2 e g","G e d d2 -2 c e","F g2 a g f2 g f","C e6 -2","F c c a2 a2 a b","C C a g2 -2 e g","F g2 a g f2 g f","C e6 -2"]],
+["Çok Çalışkan Olmalıyız",0,84,4,"Önce ilk iki ölçüyü çal. Sonra aynı parmak sırasını Mi’den başlat. Son Do’yu iki vuruş boyunca bırakma.","Bu ulus için Bu vatan için","https://notanehri.com/cok-caliskan-olmaliyiz-sarkisinin-notalari/","Nota Nehri",["C c2 d2 e2 d2","C e2 d d c4","C e2 f2 g2 f2","C g2 f f e4","F g g a g f4","C f f g f e4","G e2 f2 e2 d2","G>C g f e d c4"]],
+["23 Nisan Kutlu Olsun",1,82,4,"İlk dört sesi Fa’dan başlayarak iki kez tekrarla. Üçüncü satırın sekizliklerini dört eşit çift hâlinde çalış.","Yirmi üç Nisan Ulusal Egemenlik ve Çocuk Bayramı","https://www.kolaynota.com/23-nisan-kutlu-olsun-do-re-mi-notalari/","Kolaynota",["F f g a g f2 g2","F a2 g2 f4","C C D C2 b- a g2","Bb>F b- C b-2 a g f2","F f g a g f2 g2","F a2 g2 f4","F C b- a g a b- C D","C C b- a g a b- C2","F C b- a g a b- C D","C>F C b- a g f e f2"]],
+["Cumhuriyet Hürriyet Demek",1,84,4,"Do’yu önce tam bir vuruş, sonra biraz daha kısa çal. İki bölümün sonunda farklı bir ses duyacaksın. Beklemeyi saymayı unutma.","29 Ekim Cumhuriyet Bayramı","https://notanehri.com/cumhuriyet-hurriyet-demek-melodika-notalari/","Nota Nehri",["C c2 c. d/ e4","G d. d/ e. d/ c4","C e2 e. f/ g3 a","C g f e d e2 -2","C c2 c. d/ e4","G d. d/ e. d/ c4","C e2 e. f/ g3 a","G g f e f g2 -2"]],
+["Cumhuriyet Küçük Fidan",0,80,4,"İlk ölçüde Sol’e dört kez dokun. İkinci ölçüde Sol’leri daha uzun çal. Aradaki farkı dinle.","Küçük Fidan 29 Ekim","https://www.notalar.net/kucuk-fidan-sarki-notalari/","Notalar.net",["C g g g g f e f2","C g2 g2 f e f2","C g g g g f e f a","C g2 g2 f e f2"]],
+["Ankara Marşı",2,66,2,"Noktalı sesleri dinleyerek kısa ve uzun adımları ayır. İlk dört ölçüyü yavaş çal. Beşinci ölçüde Si bemol geliyor.","Ankara Ankara güzel Ankara","https://notanehri.com/ankara-marsi-melodika-notalari/","Nota Nehri",["Dm f. e/ d2","Dm a. g/ f2","C e g f. e/","Dm d2 -2","Gm d e f b-","Dm a2 g2","F a e f g","Dm a2 -2","Dm a2 a2","F a. C/ b- a","Gm g. f/ e. f/","Gm g2 -2","Gm g. b-/ a2","Dm f. e/ d2","C e g f. e/","Dm d2 -2"]],
+["Bugün 23 Nisan",1,76,4,"İlk Sol’den Mi’ye in, sonra La’ya sıçra. En son dört ses birer basamak iner. Do’yu uzatıp bitir.","Yirmi üç Nisan Bayramı","https://www.notalar.net/bugun-23-nisan-sarki-notalari/","Notalar.net",["C g e a g f e d d","G e f f d g f e d","C c c d e c f e d","G g g a g e g f d","G>C f e d2 c4"]],
+["Atatürk Çocukları",1,78,4,"İlk Si’de elini hazırla. Dört kısa Si’den sonra La’ya inip ince Do’ya çık. Aynı ritmin başka seslerde dönüşünü dinle.","Atatürk çocuklarıyız","https://www.notalar.net/ataturk-cocuklari-notalari/","Notalar.net",["Em e2 b b b b a b","Am C a a a a g a b","G g g g g f g a2","Dm>Em f f g g f g e2","Em b2 b b b a b C","Am a a a a g a b2","G g g g g f g a2","Dm>Em f f g g f g e2"]],
+["Atatürk Ölmedi",2,68,4,"Si bemolü önceden bul. Re’den La’ya atladıktan sonra Fa’ya in. Son satırda ince Re’ye geçerken bileğini serbest bırak.","10 Kasım İçimizde yaşıyor","https://www.notalar.net/ataturk-olmedi-sarki-notalari/","Notalar.net",["Dm d d a f e d e f","Gm g a b- C a4","Dm a a D b- a4","Gm e f g a b- C a2","Dm a a a C b- C C2","Gm D b- g a a a a2","Gm a b- C C D b- g2","Dm a8"]],
+["Biricik Öğretmenim",1,74,4,"Başparmağın Re’de, serçe parmağın La’da olsun. İkinci bölümdeki dört Sol’den sonra Fa’ya dön.","24 Kasım","https://www.notalar.net/biricik-ogretmenim-flut-notalari/","Notalar.net",["Dm d d d a a a a g","Gm>Dm g f e f e d d2","Dm d d d a a a g g","Gm>Dm f e f e d4","Gm g g g g f e f a","Dm g f e f e d3","Gm g g g g f e f a","Dm g f e f e d3"]],
+["24 Kasım Öğretmenler Günü",1,72,4,"Girişteki kısa Do’lardan sonra Mi’yi uzat. Son satırdaki üç vuruşluk Do’da içinden bir, iki, üç diye say.","Öğretmenler Günü","https://www.notalar.net/24-kasim-ogretmenler-gunu-sarkisi-notalari/","Notalar.net",["C c c d e3 e f","G e d d e d e f g","C e a g e f d d2","F d e f e e f g2","Dm a g d e f e d c","C e g e2 g2 d e","G f e2 d d e g f","C e d c6"]],
+["Orda Bir Köy Var Uzakta",2,66,4,"La’dan ince Do’ya doğru yürü. Sol diyez, Sol’ün sağındaki siyah tuş. Son iki ölçüyü önce tek başına çalış.","Orada bir köy var uzakta","https://www.kolaynota.com/orda-bir-koy-var-uzakta-do-re-mi-notalari/","Kolaynota",["Am e2 a3 b C b","E a g# e4 -2","E e b3 C D C b","Am e2 C4 -2","Dm f e d2 b4","Am e d C2 a4","E e2 d2 C b a g#","E>Am b2 a6"]],
+["Gezsen Anadolu’yu",1,72,4,"Fa ile Mi’yi birbirine bağla. İki ölçünün sonunda Re’ye geri dön. Tekrarında ilk Do yerine iki kısa Do çal.","Sen ne güzel bulursun","https://www.kolaynota.com/gezsen-anadoluyu-sarki-notalari/","Kolaynota",["Dm c f e f e f g d","Dm c f e f e c d2","Dm c c f f e f g d","Dm c f e f e c d2","Gm g a f g a g a f","Gm g4 -4","F f g e f g f g e","F f4 -4","Dm f e d c e f g d","Dm c f e f e c d2"]],
+["Menekşe Buldum Derede",1,78,4,"Sol’den ince Do’ya atla. Si’den tekrar Do’ya dön. İkinci satırda elini Mi ve La arasına taşı.","Menekşe","https://www.kolaynota.com/menekse-buldum-derede-do-re-mi-notalari/","Kolaynota",["C g C b C C b a g","C g C b C C b a g","F f g f a g f e f","F f g f a g f e f","C g C b C C b a g","C g C b C C b a g","F f g f a g f e f","F f g f a g f e f"]],
+["Küçük Çoban",0,72,4,"Do, Re, Mi’den sonra başparmağınla tekrar Do’ya dön. Aynı başlangıcın iki farklı sonunu dinle.","Küçük çoban uyur","https://www.kolaynota.com/kucuk-coban-do-re-mi-notalari/","Kolaynota",["C c d e c d2 d e","F>C f2 f2 e2 e2","C c d e c d2 d e","G>C f2 g2 c4","C g2 g f e2 d e","F>C f2 g2 e2 g2","C g2 g f e2 d e","G>C f2 g2 e4","C c d e c d2 d e","F>C f2 f2 e2 e2","C c d e c d2 d e","G>C f2 g2 c4"]],
+["Ey Bülbül",1,74,4,"Do ve Mi’yi yan yana değil bir tuş atlayarak çal. Uzun Sol’ü sayarken sıradaki Do’ya hazırlan.","Güzel kuş","https://www.kolaynota.com/ey-bulbul-do-re-mi-notalari/","Kolaynota",["C c d e2 e g f2","F>C f a g2 g f e2","C g2 g f e2 e g","F>C f2 d2 g2 e2","C c e d2 e f2 d","C e2 f g2 g3","F a2 a2 C2 b a","G g8","C c e g2 g a g2","C g C g2 g f e2","C g2 g f e2 e g","F>C f2 d2 g2 e2"]],
+["Bir Küçücük Güzel Kuş",0,76,4,"La ile Sol’ü sırayla çal. Sonraki ölçüde aynı ritmi Fa ile Sol’de dene. Sonunda Re’de kal.","Yeşil dallara kondu","https://www.kolaynota.com/bir-kucucuk-guzel-kus-do-re-mi-notalari/","Kolaynota",["F a g a g a a g2","F f g f g a a g2","Dm f f e e d d g2","Dm f f e e d d d2"]],
+["Yedi Cüceler",1,82,4,"Re’den La’ya sıçra. İkinci ölçünün başındaki Re, ilkinden bir oktav yukarıda. İki Re’yi sırayla deneyip farkı dinle.","Biz tam yedi cüceyiz","https://www.kolaynota.com/yedi-cuceler-biz-tam-7-cuceyiz-nota/","Kolaynota",["Dm d2 a f g e f d","Dm D D C C D D a2","Dm d2 a f g e f d","Dm D D C C D D a2","Dm d e f g a D a f","C>Dm g a g e f e d2","Dm d e f g a D a f","C>Dm g a g e f e d2"]],
+["Çomar",1,78,4,"Sol’den ince Do’ya sıçrayarak başla. Harfleri söyler gibi ikinci bölümdeki notaların her birini ayrı çal.","Bir çobanın köpeği varmış Bingo","https://www.kolaynota.com/comar-do-re-mi-melodika-notalari/","Kolaynota",["C g2 C C C2 g2","F>C a2 a2 g2 g2","C C2 C2 D2 D2","C E4 C4","C E2 E2 F F E2","G>C D2 D2 E E E2","C C2 C2 D D D C","G>C b g a b C4"]],
+["Bir Küçücük Aslancık",1,70,4,"La ile ince Re’yi bul. Sonraki ölçüde La’dan bir siyah tuş sağa ilerleyerek Si bemolü çal. Sol’de bekle.","Aslancık varmış","https://www.kolaynota.com/bir-kucucuk-aslancik-varmis-notalari/","Kolaynota",["Dm a a a2 D4","Gm a2 b- a g2 g2","C g g g2 C4","F g2 a g f2 f2","Dm a a a a2 a3","Gm a C b- a g4","C g g g g2 g3","F g b- a g f4"]],
+["Bebeğim Kocaman",1,70,4,"Mi’den Si’ye doğru ikişer ikişer yüksel. İnce Re’ye varınca elini sıkmadan geri dön. Uzun Mi’de dinlen.","Onu tutamam Ninni","https://www.kolaynota.com/bebegim-kocaman-do-re-mi-notalari/","Kolaynota",["Em e f g2 g a b2","G b C D C b4","Am>G C b a2 b a g2","Am>Em a a g f e4","Em g a b2 b b b2","G D D C a b4","Am>G C b a a b a g2","Am>Em a a g f e4"]],
+["Dandini Dandini Dastana",2,62,4,"Sol diyez ile La yan yana. İkisini önce yavaşça sırayla çal. Ninniyi yumuşak ve eşit bir tempoda tut.","Ninni Danalar girmiş bostana","https://www.kolaynota.com/dandini-dandini-dastana-nota/","Kolaynota",["Dm d2 e e e2 e e","E>Am g# a b g# a4","Dm a a a g# f2 e f","E>Dm g#2 g# a f4","Dm a2 a g# f2 e f","E>Dm g# g#2 a f4","Dm d2 e2 e2 g# a","E g# f f e e4"]],
+["Sar Makarayı",0,76,4,"Önce iki uzun La’yı çal. Sonra Si bemolden aşağı doğru in. Tekrarlı Sol’lerde her seferinde tuşu serbest bırak.","Sar sar sar makarayı Çöz makarayı","https://www.kolaynota.com/sar-makarayi-cocuk-sarkisi-notalari/","Kolaynota",["F a2 a2 b- a g f","C e2 a2 a2 b- a","F g f e2 b- b- a g","C f g g g b- b- a g","C f g g g b- a g f","C g g g2 -4","C g g g g g3 -","C g g g g g2 g2","C>F g g g g g f3"]],
+["Beş Küçük Maymun",1,74,4,"Başparmağını Fa’ya yerleştir. İnce Re’den Do’ya inerken dörder kez çaldığın tuşları say. Son ölçüde Fa’ya dön.","5 küçük maymun","https://www.kolaynota.com/5-kucuk-maymun-notalari/","Kolaynota",["F f2 f g a2 a2","C>F g a g e f2 f2","F a a a b- C2 C2","C>F b- C b- a a4","Dm>C D D D D C C C C","Bb>F b- b- b- b- a4","F f f f g a a a a","C>F g a g e f4"]],
+["Gel Gidelim Bizim Köye",1,74,4,"Fa ve La’yı bul. Birinci satırda Fa’ya, ikinci satırda La’ya geri dön. Üstten gelen dört Do’nun aynı hızda olmasına dikkat et.","Oynayalım güle güle","https://www.kolaynota.com/gel-gidelim-bizim-koye-do-re-mi-notalari/","Kolaynota",["F f2 f g a2 f g","C>F g2 e2 f4","F a2 a b- C2 a2","Bb>F b-2 g2 a4","F C C C C C2 D C","Bb>F b-2 C b- a4","F a a a a a2 b- a","C>F g2 C2 f4"]],
+["Ömür de Çiçek Gibi",2,66,4,"Mi’den Si’ye çıkan sıçramayı ayrı çalış. Fa diyez ile Fa’nın farklı tınladığı yerleri dinle. Son Mi’de üç vuruş say.","İnce dallarında","https://www.kolaynota.com/omur-de-cicek-gibi-do-re-mi-notalari/","Kolaynota",["Em e b a g2 f# e2","G b D C b2 a b2","Em g f e b2 g a g","Dm f2 f b a g f2","Em e6 -2"]],
+["Teşekkürler Öğretmenim",2,66,4,"İnce Mi ve Re’den La’ya inerken elini sola taşı. Son bölümde Sol diyez ve Sol’ü karşılaştır. Mi’yi yumuşak bitir.","Öğretmenler Günü 24 Kasım","https://www.kolaynota.com/tesekkurler-ogretmenim-do-re-mi-notalari/","Kolaynota",["Am E E D a a a f2","G E D2 C b D D C","Am E2 D C2 b a C","E C b D2 C b2 a","E g# g# a b g a f e","E e6 -2"]],
+["Yağmur Yağıyor",0,68,2,"Üç parmakla Fa, Sol ve La’yı çal. Yan yana iki hızlı La’yı tek vuruşa sığdırmayı dene.","Seller akıyor","https://notanehri.com/yagmur-yagiyor-melodika-ve-flut-notalari/","Nota Nehri",["F a a a g","F a/ a/ a a g","F f g f g","F a/ a/ a a g","F a a a g","F a/ a/ a a g","F f g f g","F a/ a/ a a g"]],
+["Yağ Satarım Bal Satarım",0,78,4,"La ile Sol’ün yerini bul. İlk ölçüyü iki eşit parçaya ayır. Son satırda uzun Fa’yı duyana kadar aynı hızda kal.","Yağ satarım","https://www.notalar.net/yag-satarim-bal-satarim-sarkisi-notalari/","Notalar.net",["F a a a g a a a g","F f g f g a a a g","F f f g f g a a g","F f g f g a a a g","F a g a g f g f g","F a2 a2 f4"]],
+["Kutu Kutu Pense",1,72,4,"İnce Do ile Re’yi bul. İnce Mi’de durduktan sonra basamak basamak Sol’e geri dön. Son inişi iki kez çal.","Elmamı yerse","https://www.notalar.net/kutu-kutu-pense-sarki-notlari/","Notalar.net",["C C D C D E2 D2","G D2 C D E4","G D2 D C b a g2","G D2 D C b a g2","G g6 -2"]],
+["Pazara Gidelim",0,70,4,"İlk önce La, Sol ve Fa ile çalış. İnce Do’ya sıçrayınca aynı parmakla iki kez dokun.","Bir tavuk alalım","https://www.notalar.net/pazara-gidelim-melodika-notalari/","Notalar.net",["F a a a g g f3","F a a a g g a a a","F g g a2 f2 g2","F a a C C a a C C","F a g f2 a a a2","F C C a a C4"]],
+["Otobüsün Tekerleği",1,76,4,"Do’dan Fa’ya sıçra. Tekerlek döner gibi ardışık Fa’ları düzenli çal. Son Fa’yı iki vuruş tut.","Otobüsün tekeri yuvarlak","https://www.notalar.net/otobusun-tekerlegi-sarkisi-melodika-notalari/","Notalar.net",["F c2 f f f f f2","F f a C2 a2 f2","C g2 e2 c4","F a2 f2 c4","F f f f f f f f a","F C2 a2 f2 g2","C>F c2 c2 f4"]],
+["Tembel Çocuk",0,78,4,"İlk dört sesi iki kere çal. Melodi hızlanınca Sol, La, Sol ve Fa’yı iki vuruşa yerleştir. Son Do’da bekle.","Parmaklar Tembel çocuk kalksana Frère Jacques Kardeş John","https://www.notalar.net/tembel-cocuk-sarkisi-melodika-notalari/","Notalar.net",["C c2 d2 e2 c2","C c2 d2 e2 c2","C e2 f2 g4","C e2 f2 g4","C g a g f e2 c2","C g a g f e2 c2","C c2 g2 c4","C c2 g2 c4"]],
+["Kuş Uçar",0,80,4,"Sol’den Mi’ye, sonra Fa’dan Re’ye küçük sıçramalar yap. Dört Re ile dört Mi’nin sırasını karıştırmadan ilerle.","Kuş uçar çiçek açar","https://www.notalar.net/kus-ucar-sarkisi-notalari/","Notalar.net",["C g e e2 f d d2","C c d e f g g g2","C g e e2 f d d2","C c e g g e d3","G d d d d e f e2","C e e e e f g g2","C e2 e f d2 d2","C c e g g c4"]],
+["Dalda Duran Üç Elma",2,72,3,"Üçe kadar say. İlk iki ölçüdeki La ve Sol’ü uzat. Son iki satırdaki Fa diyezleri önce tek başına bul.","Üç elma Sen de güzel","https://notanehri.com/uc-elma-sarkisinin-notalari/","Nota Nehri",["Am e2 a a a2","G>Am b g2 a3","Am e2 a a a2","G>Am b g2 a3","G b2 g a b2","D a2 f# g a2","Em g2 e f# g2","Am f e2 a3","G b2 g a b2","D a2 f# g a2","Em g2 e f# g2","Em f e2 e3"]],
+["Dostluk Oyunu",1,74,4,"İlk dört seste atla, sonra iki basamak geri gel. Tekrar eden başlangıcı her duyduğunda Fa’ya dön.","Sen de koş gel yanıma","https://www.notalar.net/dostluk-oyunu-notalari/","Notalar.net",["F f a g f g a b-2","F f a g f e d c2","F f a g f g a b-2","C>F c2 c e e f3","F f2 e2 d2 c2","F f f e d d d c2","F f a g f g a b-2","C>F f e g f e d c2"]],
+["Çocuklarız Biz",1,74,4,"Re’den La’ya sıçra. İnce Do’yu bulunca peş peşe gelen üç Do’yu eşit çal. Son Re’yi bir buçuk vuruş tut.","Şafak şafak doğarız","https://www.notalar.net/cocuklariz-biz-notalari/","Notalar.net",["Dm d a g a f a g2","G d g f g e g f2","C g C b C C C a2","F C a a f g C g g","Dm e f e f a f d2"]],
+["Kediyi Seviyorsan Alkışla",1,76,4,"İki kısa Do’dan önce üç vuruş bekle. Uzun seslerin ardından boşlukta ellerini kaldırıp bir kez alkışla.","Köpeği seviyorsan alkışla Mutluysan alkışla","https://notanehri.com/kediyi-seviyorsan-alkisla-cocuk-sarkisi-melodika-flut-keman-org-notalari/","Nota Nehri",["F -6 c c","F f2 f f f f2 e","C f g3 -2 c c","C g2 g g g g2 f","F g a3 -2 a a","Bb b-2 b- a g2 g b-","F a2 a g f2 f a","C g2 g2 e2 d e","F f4 -4"]],
+["Bugün Bayram",2,70,4,"La, Si, La, Sol, Fa grubunu bul. Aynı ezgi Sol’den başladığında bir tuş sola kay. Kısa notalar için Yavaş’ı aç.","Barış Manço Erken kalkın çocuklar","https://www.notalar.net/bugun-bayram-erken-kalkin-cocuklar-notalari/","Notalar.net",["Dm a b a g f a b a","Dm g f a b a g f f","C e2 g a g f e g","C a g f e g g a g","Dm f f e d3 -2","Dm d d e f f f f e","Dm d f f f e d f e","F f g f e c c d e","C e e e d c e e e","C d c e d e f e d"]],
+["Küçük Ayşe",0,72,4,"Sol’den ince Do’ya çık, ardından Si ve La’ya in. İkinci satırda ince Re’den başladığın inişi dinle.","Küçük Ayşe","https://www.notalar.net/kucuk-ayse-sarki-notalari/","Notalar.net",["C g2 C b a b3","G g2 C2 b2 a2","G D2 C b a b b2","Am g2 a2 a2 a2"]],
+["Tavşan Kaç Tazı Tut",1,80,4,"İlk Do’dan sonra Sol’e sıçra. Hızlı notaları ikişer ikişer düşün. Sonunda Re’den Do’ya bir adım geri gel.","Tavşan kaç","https://www.notalar.net/tavsan-kac-tazi-tut-sarki-notalari/","Notalar.net",["C c2 g g g g a2","F C a g a C a g2","G g f e d e f g g","C f e d e f g e2","G f g2 e f g e2","C d2 c6"]],
+["Row, Row, Row Your Boat",1,78,3,"Her ölçüde üçer üçer iki grup say. İnce Do’dan sonra üç kısa Sol, ardından üç Mi ve üç Do çal.","Kürek çek","https://www.kolaynota.com/row-row-row-your-boat-notalari/","Kolaynota",["C c3 c3","C c2 d e3","C e2 d e2 f","C g6","C C C C g g g","C e e e c c c","G g2 f e2 d","C c6"]]
+];
+function addSchoolSongs(){                                                        // Eski sıra numaralarını korur. Örnek kullanım addSchoolSongs()
+    schoolScores.forEach(([title,level,bpm,meter,tip,aliases,site,credit,lines])=>{
+        var artist=['Arkadaşım Eşek','Bugün Bayram'].includes(title)?'Barış Manço':'Okul şarkısı';
+        book.push({id:book.length,title,artist,level,bpm,meter,sign:meter+'/4',part:meter+'/4 · Piyano uyarlaması',tip,aliases,site,credit,bars:lines.map(decodeBar),tr:!title.startsWith('Row,'),group:'school'})
+    });
+    var common=book.find(s=>s.legacy===1);common.schoolName='Daha Dün Annemizin';
+    common.aliases='Yaşasın Okulumuz Şimdi Okullu Olduk';
+}
+function schoolTitle(s){                                                         // Okuldaki adıyla aranan eseri tanıtır. Örnek kullanım schoolTitle(book[15])
+    return s.schoolName?s.schoolName+' · '+s.title:s.title
+}
+function schoolArt(type){                                                        // Okul şarkılarına özgü kapak çizer. Örnek kullanım schoolArt(0)
+    var pictures=[
+    '<g transform="rotate(-12 50 50)"><rect x="14" y="32" width="69" height="48" rx="7" fill="#dd6247"/><rect x="14" y="28" width="69" height="48" rx="6" fill="#fff9e7"/><path d="m16 73 32-24 33 24" fill="#ffd99b"/><path d="m15 31 33 24 34-24" fill="#fff4e5" stroke="#e7904d" stroke-width="3"/><path d="M48 66C45 62 31 54 33 46C35 38 44 37 48 44C54 36 63 40 63 47C63 54 51 64 48 66Z" fill="#eb4961"/></g>',
+    '<path fill="#368664" d="M50 89Q47 47 12 56Q15 85 50 89M50 89Q50 46 85 54Q87 79 50 89"/><path d="M48 85V35" stroke="#276651" stroke-width="6"/>'+Array.from({length:7},(_,k)=>'<ellipse cx="48" cy="19" rx="11" ry="16" fill="#ef507d" transform="rotate('+k*360/7+' 48 36)"/>').join('')+'<circle cx="48" cy="36" r="16" fill="#ffde6f"/><path d="M43 37q5 8 10 0" fill="none" stroke="#7b3b42" stroke-width="2.4"/>',
+    '<path d="M18 75Q3 34 46 38Q91 26 78 75Z" fill="#5fa54f"/><ellipse cx="48" cy="59" rx="34" ry="24" fill="#9cde61"/><g fill="white"><circle cx="30" cy="36" r="16"/><circle cx="65" cy="36" r="16"/></g><g fill="#263042"><circle cx="32" cy="36" r="8"/><circle cx="63" cy="36" r="8"/></g><path d="M28 61Q48 78 66 61" stroke="#305233" stroke-width="4" fill="none" stroke-linecap="round"/>',
+    '<path fill="#f38e35" d="m66 36 23 9-23 9"/><path fill="#ffcf61" d="m5 44 23 4Q31 9 58 21Q77 25 73 52C68 88 20 84 5 44"/><path fill="#f28047" d="M15 52Q50 27 56 57Q40 77 15 52"/><circle cx="60" cy="35" r="4" fill="#171e42"/><path d="M10 78H83" stroke="#755140" stroke-width="4" stroke-linecap="round"/>',
+    '<path d="M15 48 6 27Q26 26 31 42L52 23 58 37Q76 34 87 54Q72 81 34 65L8 73Z" fill="#ff624d"/><path d="M43 44q-23 6-19 14t19-1" fill="#ffb047"/><circle cx="66" cy="48" r="8" fill="#fff"/><circle cx="68" cy="48" r="4" fill="#22254d"/><circle cx="77" cy="20" r="6" stroke="white" stroke-width="3" fill="none"/>',
+    '<g transform="rotate(-10 48 48)"><rect x="13" y="12" width="67" height="74" rx="9" fill="#39365f"/><rect x="17" y="12" width="62" height="69" rx="7" fill="#fffdf4"/><path d="M30 26H68M30 35H68M30 44H68M30 53H68M30 62H68" stroke="#b8b7f0" stroke-width="2"/><path d="M43 55V34l18-4v21M43 39l18-4" fill="none" stroke="#6840d6" stroke-width="4"/><g fill="#6840d6"><ellipse cx="38" cy="56" rx="7" ry="5"/><ellipse cx="56" cy="52" rx="7" ry="5"/></g><path d="M12 25H22M12 38H22M12 51H22M12 64H22" stroke="#39365f" stroke-width="5" stroke-linecap="round"/></g>',
+    '<path fill="#f8b144" d="m16 49 32-31 32 31v32H16Z"/><path fill="#d95455" d="m8 44 40-36 40 36-6 7-34-30-34 30Z"/><circle cx="48" cy="39" r="9" fill="white"/><path d="M48 32v7l5 2" fill="none" stroke="#3b3063" stroke-width="2"/><path d="M38 82V61q10-13 20 0v21M22 55h10v12H22zm42 0h10v12H64z" fill="#473668"/>',
+    '<path fill="#f78d39" d="M46 10 58 36 87 39 65 59 71 87 46 72 20 86 25 58 5 38 34 35Z"/><path fill="#ffdd69" d="M46 5 58 31 87 34 65 54 71 82 46 67 20 81 25 53 5 33 34 30Z"/><path d="M35 40v5m22-5v5M40 52q6 9 12 0" fill="none" stroke="#452f4a" stroke-width="4" stroke-linecap="round"/>'];
+    return '<svg viewBox="0 0 96 96" aria-hidden="true">'+pictures[type]+'</svg>'
+}
+function schoolCover(s){                                                         // Melodiyi simgeyle eşler. Örnek kullanım schoolCover(book[228])
+    var t=s.title,k=s.schoolName?7:/Postacı/.test(t)?0:/Annem|Çiçek|Menekşe/.test(t)?1:/Kurbağa/.test(t)?2:/Kuş|Bülbül/.test(t)?3:/Balık/.test(t)?4:5+s.id%3;
+    return '<span class="cover schoolCover" style="background:'+['#ffd494','#ffdae5','#c5f1dc','#c9ebff','#b5eaf5','#dfd7ff','#ffdfbc','#ddd9fe'][k]+'">'+schoolArt(k)+'</span>'
+}
+function listeningArt(){                                                        // Kulaklıklı kedi çizimini üretir. Örnek kullanım listeningArt()
+    return '<svg viewBox="0 0 146 120" aria-hidden="true" class="listenArt"><g fill="none" stroke-linecap="round"><path d="M22 72C17 -9 129 -9 124 72" stroke="#302455" stroke-width="12"/><path d="M25 49C36 -1 108 -1 122 49" stroke="#947af4" stroke-width="5"/></g><path d="M30 66 33 22Q34 13 43 21L60 36Q72 32 87 36L106 19Q113 15 114 27L116 71Q132 110 74 111Q12 111 30 66Z" fill="#ffd58b" stroke="#392855" stroke-width="4" stroke-linejoin="round"/><path d="m41 34 10 10-11 5m65-15-11 10 11 5" fill="#ed8778"/><path d="M65 37v9m9-10v12m9-11v8" stroke="#e79650" stroke-width="5" stroke-linecap="round"/><ellipse cx="73" cy="89" rx="30" ry="19" fill="#fff4db"/><path d="M45 70q8 10 16 0m24 0q8 10 16 0M63 88q6 8 10-1 5 9 11 1" fill="none" stroke="#312549" stroke-linecap="round" stroke-width="4"/><path d="M67 80q6-5 12 0l-6 6Z" fill="#492c45"/><g fill="#f68b7a"><ellipse cx="45" cy="83" rx="7" ry="4"/><ellipse cx="101" cy="83" rx="7" ry="4"/></g>'+[0,1].map(i=>'<g transform="'+(i?'translate(146 0) scale(-1 1)':'')+'"><rect x="10" y="57" width="24" height="38" rx="11" fill="#9981ff" stroke="#392855" stroke-width="4"/><rect x="23" y="52" width="14" height="48" rx="7" fill="#6350ce" stroke="#392855" stroke-width="4"/><path d="M16 68v11" stroke="white" stroke-linecap="round" stroke-width="3"/></g>').join('')+'</svg>'
+}
+function newActivities(){                                                       // İki çalışmaya doğrudan giriş verir. Örnek kullanım newActivities()
+    return '<div class="schoolDoors"><button data-a="school">'+schoolArt(5)+'<span><b>Okul şarkıları</b><small>'+(schoolScores.length+1)+' parça · Nota ve akorlar</small></span>'+icon('arrow')+'</button><button data-a="guess">'+listeningArt()+'<span><b>Nota tahmini</b><small>Dinle ve seç · 10 soru</small></span>'+icon('arrow')+'</button></div>'
+}
+
+var earRound=null,earRelease=null,earEnd=0,earSerial=0;
+var earPools=[[60,62,64],[60,62,64,65,67],[60,62,64,65,67,69,71]];
+function earNames(m){                                                         // Ses adını Türkçe verir. Örnek kullanım earNames(60)
+    return pitches[m%12]
+}
+function earBest(l){                                                          // Seviyeye ait rekoru okur. Örnek kullanım earBest(0)
+    var result=pref.earRecords?.[l];
+    return Number.isInteger(result)&&result>=0&&result<=10?result:0
+}
+function stopEar(){                                                           // Sesi ve gecikmiş bildirimi iptal eder. Örnek kullanım stopEar()
+    earSerial++;clearTimeout(earEnd);
+    if(earRelease){earRelease();earRelease=null}
+    $('earDesk')?.classList.remove('sounding');all('.activeTone').forEach(key=>key.classList.remove('activeTone'))
+}
+function leaveEar(){                                                          // Ekrandan ayrılınca turu bırakır. Örnek kullanım leaveEar()
+    if(earRound){stopEar();earRound=null}
+}
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&earRound)stopEar()});
+window.addEventListener('pagehide',()=>{if(earRound)stopEar()});
+function guessSound(m,question=false){                                        // Hedefi tuşlarda göstermeden seslendirir. Örnek kullanım guessSound(60,true)
+    stopEar();
+    var r=earRound,serial=earSerial,desk=$('earDesk'),help=$('earSoundHelp');
+    if(!r||!desk)return;
+    help.textContent='';
+    function failSound(){                                                     // Sessiz kaldıysa yeniden denetir. Örnek kullanım failSound()
+        if(serial!==earSerial)return;
+        stopEar();help.textContent='Ses başlamadı. Cihazının sesini kontrol edip yeniden dokun. Sorun sürerse güncel Safari veya Chrome ile dene.'
+    }
+    function heard(){                                                         // Ses başlayınca seçimleri etkinleştirir. Örnek kullanım heard()
+        if(serial!==earSerial)return;
+        clearTimeout(earEnd);desk.classList.add('sounding');desk.querySelector('[data-a="earSample:'+m+'"]')?.classList.add('activeTone');
+        if(question&&r.picked===null){r.heard=true;all('.earChoices button').forEach(b=>b.disabled=false)}
+        earEnd=setTimeout(stopEar,1100)
+    }
+    if(!pref.volume){
+        help.innerHTML='Piyano sesi kapalı. '+btn('earVolume','Sesi aç ve dinle','vol','link');r.muted=[m,question];return
+    }
+    try{
+        warm();
+        if(useMedia){
+            earEnd=setTimeout(failSound,2500);earRelease=mediaVoice(m,.82,1,heard,failSound);
+        }else{
+            var start=()=>{if(serial!==earSerial)return;if(audio.state!=='running')return failSound();earRelease=voice(m,.82,0);heard()};
+            if(audio.state==='running')start();
+            else{earEnd=setTimeout(failSound,1900);audio.resume().then(()=>{if(serial===earSerial){clearTimeout(earEnd);start()}}).catch(failSound)}
+        }
+    }catch(e){failSound()}
+}
+function earMix(list){                                                        // Şıkları karıştırır. Örnek kullanım earMix([60,62,64])
+    var a=list.slice();
+    for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}
+    return a
+}
+function earLobby(level=0){                                                   // Ön dinlemeyi açar. Örnek kullanım earLobby(0)
+    page('practice',titleBar('Nota tahmini','',btn('practice','Alıştırmalar','back','link')),'<div class="earDesk" id="earDesk"></div>');
+    document.body.dataset.view='guess';earRound={level,phase:'ready'};earSetup(level);
+    if(pref.volume&&navigator.userActivation?.isActive){try{warm()}catch(e){$('earSoundHelp').textContent='Sesi başlatmak için bir notaya dokun.'}}
+}
+function earSetup(l){                                                         // Seviye, rekor ve örnekleri gösterir. Örnek kullanım earSetup(1)
+    stopEar();earRound.level=l;earRound.muted=null;
+    var keys=earPools[l];
+    $('earDesk').innerHTML='<div class="earIntro">'+listeningArt()+'<div><h2>Bu hangi nota?</h2><p>Bir piyano sesi duyacaksın. Dinle, sonra adını seç. Acele etme, süre sınırı yok.</p></div></div>'+
+    '<div class="earInner"><div class="earLine"><b>Seviyeni seç</b><span>En iyi sonuç · '+earBest(l)+'/10</span></div><div class="earModes" role="group" aria-label="Oyun seviyesi">'+earPools.map((pool,i)=>'<button aria-pressed="'+(i===l)+'" data-a="earLevel:'+i+'">'+levels[i]+'<small>'+pool.length+' nota</small></button>').join('')+'</div>'+
+    '<div class="earLine"><b>Önce sesleri tanı</b><span>Dinlemek için dokun</span></div><div class="earSamples">'+keys.map(m=>btn('earSample:'+m,earNames(m),'','earSample')).join('')+'</div><div id="earSoundHelp" role="status"></div>'+
+    btn('earStart','Oyuna başla · 10 soru','play','btn primary earGo')+'</div>'
+}
+function earStart(){                                                          // Her turda tüm sesleri dengeli dağıtır. Örnek kullanım earStart()
+    var l=earRound.level,pool=earPools[l],deck=[];
+    while(deck.length<10){
+        var pack=earMix(pool);
+        if(pack[0]===deck.at(-1))pack.push(pack.shift());
+        deck.push(...pack)
+    }
+    earRound={phase:'play',level:l,deck:deck.slice(0,10),answers:[],score:0,run:0,peak:0};
+    earAsk()
+}
+function earAsk(){                                                            // Yeni sesi dokunma anında çalar. Örnek kullanım earAsk()
+    var r=earRound;
+    r.target=r.deck[r.answers.length];r.picked=null;r.heard=false;
+    r.options=earMix([r.target,...earMix(earPools[r.level].filter(m=>m!==r.target)).slice(0,3)]);
+    earDraw();guessSound(r.target,true);if(window.scrollY)window.scrollTo(0,0);
+    $('earListen').focus({preventScroll:true})
+}
+function earRail(r){                                                          // On sorunun ilerlemesini çizer. Örnek kullanım earRail(earRound)
+    return '<div class="earRail" aria-hidden="true">'+r.deck.map((m,i)=>'<i class="'+(i<r.answers.length?(r.answers[i]===m?'earHit':'earMiss'):i===r.answers.length?'earCurrent':'')+'"></i>').join('')+'</div>'
+}
+function earDraw(){                                                           // Çözüm öncesinde yalnızca şıkları gösterir. Örnek kullanım earDraw()
+    var r=earRound,locked=r.picked!==null,right=r.picked===r.target,q=r.answers.length+(locked?0:1);
+    var wave='<span class="earWave" aria-hidden="true">'+[9,17,29,16,38,25,49,40,20,31,17,10].map((v,i)=>'<i style="height:'+v+'%;animation-delay:-'+i*83+'ms"></i>').join('')+'</span>';
+    var answer=locked?'<div class="earResult '+(right?'correct':'revise')+'"><strong>'+(right?'Doğru, '+earNames(r.target)+'!':'Duyduğun ses '+earNames(r.target)+'.')+'</strong> '+(right?(r.run>1?'Üst üste '+r.run+' doğru.':'Bu sesi aklında tut.'):'Seçtiğin '+earNames(r.picked)+' daha '+(r.picked<r.target?'kalın.':'ince.'))+'</div>':'';
+    $('earDesk').innerHTML='<div class="earInner"><div class="earLine"><b>'+levels[r.level]+' · Soru '+q+'/10</b><span>'+r.score+' doğru · Seri '+r.run+'</span></div>'+earRail(r)+
+    '<button id="earListen" data-a="earListen" aria-label="Soru sesini tekrar dinle">'+wave+listeningArt()+wave+'<span>'+icon('vol')+'Tekrar dinle</span></button>'+
+    '<div class="earPrompt"><h2>Hangi notayı duydun?</h2>'+btn('earDo','Do’yu dinle','vol','link')+'</div>'+
+    '<div class="earChoices size'+r.options.length+'" role="group" aria-label="Nota seçenekleri">'+r.options.map((m,i)=>{
+        var ok=locked&&m===r.target,no=locked&&!ok&&m===r.picked;
+        return '<button class="'+(ok?'right':no?'wrong':'')+'" data-a="earPick:'+i+'" '+(locked||!r.heard?'disabled':'')+'><small>'+String.fromCharCode(65+i)+'</small>'+earNames(m)+(ok?icon('check'):no?'<em>×</em>':'')+'</button>'
+    }).join('')+'</div><div id="earSoundHelp" role="status"></div><div id="earReply" tabindex="-1">'+answer+'</div>'+
+    (locked?'<div class="earActions">'+(!right?btn('earMine','Seçimim · '+earNames(r.picked),'vol','btn')+btn('earTrue','Doğru · '+earNames(r.target),'vol','btn'):'')+btn('earNext',q===10?'Sonucumu gör':'Sonraki soru','arrow','btn primary')+'</div>':'<p class="earHint">Kararsızsan Do’yu dinle, sonra soru sesini tekrar çal.</p>')+'</div>'
+}
+function earPick(i){                                                         // İlk yanıtı sayar, mükerrer puanı engeller. Örnek kullanım earPick(1)
+    var r=earRound;
+    if(r.picked!==null||!r.heard||!Number.isInteger(i)||r.options[i]===undefined)return;
+    stopEar();countPractice();r.picked=r.options[i];r.answers.push(r.picked);
+    if(r.picked===r.target){r.score++;r.run++;r.peak=Math.max(r.peak,r.run)}else r.run=0;
+    if(r.answers.length===10){
+        pref.earRecords=earPools.map((_,l)=>l===r.level?Math.max(earBest(l),r.score):earBest(l));save()
+    }
+    earDraw();$('earReply').focus({preventScroll:true});
+    document.querySelector('[data-a="earNext"]').scrollIntoView({block:'nearest'})
+}
+function earFinish(){                                                        // Sonuç ve yanlış sesler için tekrar sunar. Örnek kullanım earFinish()
+    stopEar();var r=earRound;r.phase='done';
+    var study=Array.from(new Set(r.deck.filter((m,i)=>r.answers[i]!==m)));
+    $('earDesk').innerHTML='<div class="earIntro">'+listeningArt()+'<div><h2 tabindex="-1" id="earTotal">'+r.score+' / 10 doğru</h2><p>'+levels[r.level]+' · En uzun seri '+r.peak+' · Rekor '+earBest(r.level)+'/10</p></div></div><div class="earInner">'+earRail(r)+
+    (study.length?'<h3>Bir kez daha dinle</h3><p class="earHint">Bu turda karıştırdığın seslere dokun.</p><div class="earSamples">'+study.map(m=>btn('earSample:'+m,earNames(m),'','earSample')).join('')+'</div>':'<h3>Hepsini bildin!</h3><p class="earHint">Sesleri çok iyi ayırt ettin.</p>')+
+    '<div id="earSoundHelp" role="status"></div><div class="earActions">'+btn('earAgain','Tekrar oyna','repeat','btn primary')+btn('guess:'+Math.min(2,r.level+(r.score>=8?1:0)),'Seviye seç','target')+'</div></div>';
+    $('earTotal').focus()
+}
+function earAction(a,n){                                                     // Yalnız etkin turdaki eylemi işler. Örnek kullanım earAction('earPick',0)
+    var r=earRound;
+    if(a==='guess'){earLobby(earPools[n]?n:0);return true}
+    if(!r)return false;
+    if(a==='earVolume'&&r.muted){volume(65);guessSound(...r.muted);return true}
+    if(r.phase==='ready'&&a==='earLevel'&&earPools[n]){earSetup(n);document.querySelector('[data-a="earLevel:'+n+'"]').focus({preventScroll:true});return true}
+    if(r.phase!=='play'&&a==='earSample'&&earPools[r.level].includes(n)){guessSound(n);return true}
+    if((r.phase==='ready'&&a==='earStart')||(r.phase==='done'&&a==='earAgain')){earStart();return true}
+    if(r.phase!=='play')return false;
+    if(a==='earListen')guessSound(r.target,true);
+    else if(a==='earDo')guessSound(60);
+    else if(a==='earPick')earPick(n);
+    else if(r.picked===null)return false;
+    else if(a==='earMine')guessSound(r.picked);
+    else if(a==='earTrue')guessSound(r.target);
+    else if(a==='earNext'){if(r.answers.length===10)earFinish();else earAsk()}
+    else return false;
+    return true
 }
 
 </script>

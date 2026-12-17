@@ -5,7 +5,9 @@
 Piyano ve nota okumaya yeni başlayanlar için Türkçe, bağımsız bir eğitim uygulaması. İlk kez açıyorsan **İlk dersim** ile orta Do’yu bul ve üç tuşla ilk melodini çal.
 
 - Basit, Orta ve Zor seviyelerinde 96 ders ve 3 seviye sınavı
-- 228 şarkı, Türkçe ve zorluk filtreleri, nota ve akor çalışmaları
+- 292 şarkı, Türkçe ve zorluk filtreleri, nota ve akor çalışmaları
+- [Okul şarkıları](https://baranseren.github.io/casiopiyano/?ac=okul-sarkilari) seçkisinde Bak Postacı Geliyor ve Benim Annem Güzel Annem dâhil 65 parça
+- [Nota tahmini](https://baranseren.github.io/casiopiyano/?ac=nota-tahmini) oyununda üç seviye, 10 soruluk turlar ve karıştırdığın sesleri tekrar dinleme
 - 9 el ve parmak egzersizi, günlük süre hedefi, haftalık çizelge ve 9 rozet
 - Ekran piyanosu, metronom, tek nota için mikrofon desteği ve uyumlu tarayıcılarda MIDI
 - Arama ve yer imleriyle 64 sayfalık Türkçe kullanım kılavuzu

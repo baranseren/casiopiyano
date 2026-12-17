@@ -1,5 +1,5 @@
 ﻿
-var cacheName='casiopiyano-pages-a33e504e906fef7a',files=['index.html','manifest.json','icon-180.png','icon-192.png','icon-512.png'];
+var cacheName='casiopiyano-pages-9c37d7ed85f76356',files=['index.html','manifest.json','icon-180.png','icon-192.png','icon-512.png'];
 var root=self.registration.scope;
 self.addEventListener('install',event=>event.waitUntil((async()=>{
     var cache=await caches.open(cacheName);
