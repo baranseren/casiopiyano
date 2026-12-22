@@ -6,6 +6,8 @@ Piyano ve nota okumaya yeni başlayanlar için Türkçe, bağımsız bir eğitim
 
 - Basit, Orta ve Zor seviyelerinde 96 ders ve 3 seviye sınavı
 - 292 şarkı, Türkçe ve zorluk filtreleri, nota ve akor çalışmaları
+- Şarkıların tamamında sağ el için 1–5 arası parmak önerileri, sol el akorlarında 5 · 3 · 1 sırası ve görsel el rehberi
+- [Düşen notalar](https://baranseren.github.io/casiopiyano/?ac=dusen-notalar) oyununda 292 şarkı, Öğren ve Ritmi yakala modları, üç hız, puan ve seri
 - [Okul şarkıları](https://baranseren.github.io/casiopiyano/?ac=okul-sarkilari) seçkisinde Bak Postacı Geliyor ve Benim Annem Güzel Annem dâhil 65 parça
 - [Nota tahmini](https://baranseren.github.io/casiopiyano/?ac=nota-tahmini) oyununda üç seviye, 10 soruluk turlar ve karıştırdığın sesleri tekrar dinleme
 - 9 el ve parmak egzersizi, günlük süre hedefi, haftalık çizelge ve 9 rozet
