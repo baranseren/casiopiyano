@@ -1,4 +1,4 @@
-﻿var cacheName='casiopiyano-pages-ebd07e101b8a688c',build='202612221708',files=['index.html','manifest.json','icon-180.png','icon-192.png','icon-512.png'];
+﻿var cacheName='casiopiyano-pages-be3e5ece7e2d22b5',build='202612221718',files=['index.html','manifest.json','icon-180.png','icon-192.png','icon-512.png'];
 var root=self.registration.scope;
 self.addEventListener('install',event=>event.waitUntil((async()=>{
     var cache=await caches.open(cacheName);                                // Sayfanın az önce inen kopyası yeniden indirilmez, yalnız doğrulanır.
